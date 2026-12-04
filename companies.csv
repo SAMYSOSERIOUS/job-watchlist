@@ -1,0 +1,578 @@
+name,city,ats,slug
+N26,Berlin,greenhouse,n26
+HelloFresh,Berlin,greenhouse,hellofresh
+GetYourGuide,Berlin,,getyourguide
+SumUp,Berlin,greenhouse,sumup
+Contentful,Berlin,greenhouse,contentful
+Delivery Hero,Berlin,smartrecruiters,DeliveryHero
+Trade Republic,Berlin,,traderepublic/traderepublicbank
+Taxfix,Berlin,,taxfix
+Raisin,Berlin,,raisin
+Mambu,Berlin,,mambu
+Solaris,Berlin,,solarisbank/solaris
+Moonfare,Berlin,,moonfare
+Forto,Berlin,,forto
+sennder,Berlin,,sennder
+Pitch,Berlin,,pitch
+Babbel,Berlin,,babbel
+Blinkist,Berlin,,blinkist
+SoundCloud,Berlin,,soundcloud
+Ecosia,Berlin,,ecosia
+Omio,Berlin,,omio
+Vay,Berlin,,vay
+Enpal,Berlin,,enpal
+Zolar,Berlin,,zolar
+Grover,Berlin,,grover
+Billie,Berlin,,billie
+Upvest,Berlin,,upvest
+Vivid Money,Berlin,,vivid/vividmoney
+Pliant,Berlin,,pliant
+Moss,Berlin,,moss/getmoss
+wefox,Berlin,,wefox
+Ada Health,Berlin,,ada/adahealth
+Doctolib,Berlin,,doctolib
+Thermondo,Berlin,,thermondo
+AUTO1 Group,Berlin,,auto1/auto1group
+heycar,Berlin,,heycar
+Wunderflats,Berlin,,wunderflats
+Urban Sports Club,Berlin,,urbansportsclub
+Tourlane,Berlin,,tourlane
+Adjust,Berlin,,adjust
+Wooga,Berlin,greenhouse,wooga
+Kolibri Games,Berlin,,kolibrigames
+Klarna,Berlin,,klarna
+Parloa,Berlin,greenhouse,parloa
+Merantix Momentum,Berlin,,merantixmomentum/merantix
+Nyonic,Berlin,,nyonic
+Cambrium,Berlin,,cambrium
+Qdrant,Berlin,,qdrant
+deepset,Berlin,,deepset
+Jina AI,Berlin,,jinaai/jina
+Langfuse,Berlin,ashby,langfuse
+n8n,Berlin,ashby,n8n
+Camunda,Berlin,,camunda
+Productsup,Berlin,,productsup
+Spryker,Berlin,,spryker
+Zenjob,Berlin,,zenjob
+Candis,Berlin,,candis
+Circula,Berlin,personio,circula
+Kontist,Berlin,,kontist
+Qonto,Berlin,,qonto
+Mondu,Berlin,,mondu
+Banxware,Berlin,,banxware
+Finoa,Berlin,,finoa
+smava,Berlin,,smava
+ELEMENT Insurance,Berlin,,element/elementinsurance
+idealo,Berlin,,idealo
+ResearchGate,Berlin,,researchgate
+Zeotap,Berlin,,zeotap
+Remerge,Berlin,,remerge
+flaconi,Berlin,,flaconi
+Outfittery,Berlin,,outfittery
+Mister Spex,Berlin,,misterspex
+momox,Berlin,,momox
+rebuy,Berlin,,rebuy
+Choco,Berlin,,choco
+Formo,Berlin,,formo
+Marley Spoon,Berlin,,marleyspoon
+Just Eat Takeaway (Lieferando),Berlin,,justeattakeaway
+Wolt,Berlin,,wolt
+Bolt,Berlin,,bolt
+MILES Mobility,Berlin,,milesmobility/miles
+Planet Labs Germany,Berlin,,planetlabs
+LiveEO,Berlin,,liveeo
+UP42,Berlin,,up42
+Lengoo,Berlin,,lengoo
+Rasa,Berlin,,rasa
+Aignostics,Berlin,,aignostics
+Vara,Berlin,,vara
+Patient21,Berlin,,patient21
+Doctorly,Berlin,,doctorly
+PAIR Finance,Berlin,personio,pair
+Gemma Analytics,Berlin,personio,gemma
+Almedia,Berlin,,almedia
+CarOnSale,Berlin,greenhouse,caronsale
+Scout24,Berlin,smartrecruiters,Scout24
+home24,Berlin,,home24
+Dott,Berlin,,ridedott/dott
+Flink,Berlin,,goflink/flink
+Bunch,Berlin,,bunch
+LIQID,Berlin,,liqid
+Ratepay,Berlin,,ratepay
+Adyen,Berlin,greenhouse,adyen
+Stripe,Berlin,greenhouse,stripe
+Twilio,Berlin,greenhouse,twilio
+Zendesk,Berlin,,zendesk
+HubSpot,Berlin,,hubspot
+Shopify,Berlin,,shopify
+MongoDB,Berlin,greenhouse,mongodb
+Databricks,Berlin,greenhouse,databricks
+Snowflake,Berlin,,snowflake
+Confluent,Berlin,,confluent
+Wayfair,Berlin,,wayfair
+Pleo,Berlin,,pleo
+Aiven,Berlin,,aiven
+CrateDB,Berlin,,crateio/crate
+Taktile,Berlin,,taktile
+Kittl,Berlin,,kittl
+alcemy,Berlin,,alcemy
+ecoworks,Berlin,,ecoworks
+Enapter,Berlin,,enapter
+Xayn,Berlin,,xayn
+MOTOR Ai,Berlin,,motorai
+Peregrine Technologies,Berlin,,peregrine/peregrinetechnologies
+dida,Berlin,,dida
+Datawrapper,Berlin,,datawrapper
+Blacklane,Berlin,,blacklane
+BRYTER,Berlin,,bryter
+Leapsome,Berlin,,leapsome
+HeyJobs,Berlin,,heyjobs
+WorkMotion,Berlin,,workmotion
+Unity,Berlin,,unity
+Epic Games,Berlin,,epicgames
+Ubisoft Germany,Berlin,smartrecruiters,Ubisoft2
+YAGER,Berlin,,yager
+Lovehoney Group,Berlin,,lovehoneygroup/lovehoney
+Fospha,Berlin,,fospha
+Wonder (workflow),Berlin,,wonder
+Trawa,Berlin,,trawa
+Tanso,Munich,,tanso
+Ostrom,Berlin,,ostrom
+Lichtblick eMobility,Berlin,,lichtblick
+1KOMMA5,Hamburg,,1komma5grad/1komma5
+Octopus Energy Germany,Munich,,octopusenergy
+Tibber,Berlin,,tibber
+Sunhat,Cologne,,sunhat
+Plan A,Berlin,,plana/planaearth
+Klima,Berlin,,klima
+Cleanhub,Berlin,,cleanhub
+Carbonfuture,Freiburg,,carbonfuture
+Pina Earth,Munich,,pinaearth
+Everphone,Berlin,,everphone
+Razor Group,Berlin,,razorgroup
+SellerX,Berlin,,sellerx
+Ankorstore,Berlin,,ankorstore
+Agicap,Berlin,,agicap
+Payhawk,Berlin,,payhawk
+Spendesk,Berlin,,spendesk
+Personio,Munich,,personio
+Celonis,Munich,greenhouse,celonis
+Scalable Capital,Munich,,scalablecapital/scalable
+Helsing,Munich,greenhouse,helsing
+Isar Aerospace,Munich,,isaraerospace
+Flix,Munich,,flix/flixbus
+Agile Robots,Munich,,agilerobots
+KONUX,Munich,,konux
+tado,Munich,,tado
+NavVis,Munich,,navvis
+TWAICE,Munich,,twaice
+Luminovo,Munich,,luminovo
+Demodesk,Munich,,demodesk
+Alasco,Munich,,alasco
+ProGlove,Munich,,proglove
+Franka Robotics,Munich,,franka/frankarobotics
+Blickfeld,Munich,,blickfeld
+EGYM,Munich,,egym
+Freeletics,Munich,,freeletics
+Holidu,Munich,,holidu
+Stylight,Munich,,stylight
+limehome,Munich,,limehome
+Tacto,Munich,,tacto
+FINN,Munich,,finn/finnauto
+IDnow,Munich,,idnow
+Hawk AI,Munich,,hawkai/hawk
+Kaia Health,Munich,,kaiahealth
+deepc,Munich,,deepc
+parcelLab,Munich,,parcellab
+Userlane,Munich,,userlane
+planqc,Munich,,planqc
+Reverion,Munich,,reverion
+The Exploration Company,Munich,,theexplorationcompany/exploration
+Orbem,Munich,,orbem
+tozero,Munich,,tozero
+OroraTech,Munich,,ororatech
+Proxima Fusion,Munich,,proximafusion
+Marvel Fusion,Munich,,marvelfusion
+IQM Quantum Computers,Munich,,iqm/meetiqm
+sonnen,Wildpoldsried,,sonnen
+commercetools,Munich,,commercetools
+Usercentrics,Munich,,usercentrics
+Westwing,Munich,,westwing
+ottonova,Munich,,ottonova
+CHECK24,Munich,,check24
+Avi Medical,Munich,,avimedical
+Planet A Foods,Munich,,planetafoods
+Alexander Thamm,Munich,,alexanderthamm/at
+appliedAI Initiative,Munich,,appliedai
+Motius,Munich,,motius
+TNG Technology Consulting,Munich,,tngtech/tng
+MaibornWolff,Munich,,maibornwolff
+Netlight,Munich,lever,netlight
+QuantCo,Munich,,quantco
+Cloudflare,Munich,greenhouse,cloudflare
+Palantir,Munich,lever,palantir
+Dataiku,Munich,,dataiku
+Aleph Alpha,Heidelberg,ashby,alephalpha
+Sereact,Stuttgart,,sereact
+RobCo,Munich,,robco
+Quantum Systems,Munich,,quantumsystems/quantum-systems
+ARX Robotics,Munich,,arxrobotics/arx
+Vectornator (Linearity),Berlin,,linearity
+Lakera,Munich,,lakera
+Celus,Munich,,celus
+Fernride,Munich,,fernride
+Wingcopter,Darmstadt,,wingcopter
+Volocopter,Bruchsal,,volocopter
+Rocket Factory Augsburg,Augsburg,,rfa/rocketfactory
+Xentral,Augsburg,,xentral
+KUKA,Augsburg,,kuka
+Hensoldt,Ulm,,hensoldt
+Clark,Frankfurt,,clark
+creditshelf,Frankfurt,,creditshelf
+Fintiba,Frankfurt,,fintiba
+statworx,Frankfurt,,statworx
+d-fine,Frankfurt,,dfine/d-fine
+360T,Frankfurt,,360t
+Nintendo of Europe,Frankfurt,,nintendo/nintendoofeurope
+Crytek,Frankfurt,,crytek
+Keen Games,Frankfurt,,keengames
+Deck13,Frankfurt,,deck13
+Software AG,Darmstadt,,softwareag
+Lufthansa Industry Solutions,Frankfurt,,lhind/lufthansaindustrysolutions
+Unit8,Frankfurt,workable,unit8
+Artefact Germany,Frankfurt,,artefact
+Capco,Frankfurt,,capco
+Senacor,Frankfurt,,senacor
+Finanz Informatik,Frankfurt,,finanzinformatik
+Emma Sleep,Frankfurt,,emma/emmasleep
+Raisin Bank,Frankfurt,,raisinbank
+Arago,Frankfurt,,arago
+Deutsche Familienversicherung,Frankfurt,,dfv
+Sanofi Digital Frankfurt,Frankfurt,,sanofi
+Fresenius Digital Technology,Bad Homburg,,fresenius
+Merck Group,Darmstadt,,merckgroup
+Samsung Electronics Germany,Schwalbach,,samsung
+Honda R&D Europe,Offenbach,,hondaresearch/honda
+Hyundai Motor Europe,Offenbach,,hyundai
+Opel Stellantis,Ruesselsheim,,stellantis
+Procter & Gamble Germany,Schwalbach,,pg
+Payone,Frankfurt,,payone
+Worldline Germany,Frankfurt,,worldline
+Moody's Germany,Frankfurt,,moodys
+ING Germany,Frankfurt,,ing
+Scope Group,Frankfurt,,scopegroup/scope
+Hypoport,Berlin,,hypoport
+Deutsche Boerse Digital,Frankfurt,,deutscheboerse
+FREE NOW,Hamburg,greenhouse,freenow
+ABOUT YOU,Hamburg,,aboutyou
+InnoGames,Hamburg,lever,innogames
+Goodgame Studios,Hamburg,,goodgamestudios
+Bigpoint,Hamburg,,bigpoint
+adjoe,Hamburg,,adjoe
+quantilope,Hamburg,,quantilope
+Jimdo,Hamburg,,jimdo
+Statista,Hamburg,,statista
+Appinio,Hamburg,,appinio
+Facelift,Hamburg,,facelift
+Nect,Hamburg,,nect
+Taxdoo,Hamburg,,taxdoo
+collectAI,Hamburg,,collectai
+Exporo,Hamburg,,exporo
+New Work SE (XING),Hamburg,,newwork/new-work
+ParshipMeet Group,Hamburg,,parshipmeet
+Wunder Mobility,Hamburg,,wundermobility
+Cargonexx,Hamburg,,cargonexx
+Tiplu,Hamburg,,tiplu
+Ubilabs,Hamburg,,ubilabs
+freiheit.com,Hamburg,,freiheit
+Evotec,Hamburg,,evotec
+Eppendorf,Hamburg,,eppendorf
+Olympus Europa,Hamburg,,olympus
+Nordex,Hamburg,,nordex
+Hapag-Lloyd,Hamburg,,hapaglloyd
+Kuehne+Nagel Germany,Hamburg,,kuehnenagel
+Beiersdorf,Hamburg,,beiersdorf
+Tchibo,Hamburg,,tchibo
+Fielmann Digital,Hamburg,,fielmann
+Otto Group one.O,Hamburg,,otto
+Gruner + Jahr / RTL Data,Hamburg,,rtl
+DESY,Hamburg,,desy
+European XFEL,Schenefeld,,xfel
+Lufthansa Technik,Hamburg,,lufthansatechnik
+Dynatrace Germany,Hamburg,,dynatrace
+Dropbox Germany,Hamburg,,dropbox
+Hermes Germany,Hamburg,,hermes
+Breuninger Digital,Stuttgart,,breuninger
+Flip,Stuttgart,,flip/getflip
+Instagrid,Stuttgart,,instagrid
+cellcentric,Stuttgart,,cellcentric
+DeepScenario,Stuttgart,,deepscenario
+Vector Informatik,Stuttgart,,vector
+TeamViewer,Goeppingen,,teamviewer
+Bosch,Stuttgart,smartrecruiters,BoschGroup
+TRUMPF,Ditzingen,,trumpf
+Festo,Esslingen,,festo
+Thieme,Stuttgart,,thieme
+GFT Technologies,Stuttgart,,gft
+Exyte,Stuttgart,,exyte
+Mackevision (Accenture Song),Stuttgart,,mackevision
+Schwarz Digits,Neckarsulm,,schwarzdigits/schwarz
+STACKIT,Neckarsulm,,stackit
+Lidl Digital,Neckarsulm,,lidl
+Bechtle,Neckarsulm,,bechtle
+Wuerth IT,Kuenzelsau,,wuerth
+ebm-papst neo,Dortmund,,ebmpapst
+Novatec,Stuttgart,,novatec
+CureVac,Tuebingen,,curevac
+Black Forest Labs,Freiburg,ashby,blackforestlabs/black-forest-labs
+constellr,Freiburg,,constellr
+Haufe Group,Freiburg,,haufe/haufegroup
+SICK AG,Waldkirch,,sick
+Testo,Titisee-Neustadt,,testo
+Chrono24,Karlsruhe,,chrono24
+Blue Yonder,Karlsruhe,,blueyonder
+inovex,Karlsruhe,,inovex
+Gameforge,Karlsruhe,,gameforge
+EXXETA,Karlsruhe,,exxeta
+thingsTHINKING,Karlsruhe,,thingsthinking
+Kenbun,Karlsruhe,,kenbun
+1&1 / GMX,Karlsruhe,,1und1/united-internet
+Edgeless Systems,Bochum,,edgelesssystems/edgeless
+osapiens,Mannheim,,osapiens
+SNOCKS,Mannheim,,snocks
+Camelot ITLab,Mannheim,,camelot
+paretos,Heidelberg,,paretos
+Getsafe,Heidelberg,,getsafe
+Instaffo,Heidelberg,,instaffo
+Ameria,Heidelberg,,ameria
+Unzer,Heidelberg,,unzer
+Verivox,Heidelberg,,verivox
+Molecular Health,Heidelberg,,molecularhealth
+Heidelberg Engineering,Heidelberg,,heidelbergengineering
+SAS Institute Germany,Heidelberg,,sas
+Springer Nature,Heidelberg,,springernature
+Rewire,Heidelberg,,rewire/rewirenow
+Schwarz Corporate Solutions,Neckarsulm,,schwarzcorporatesolutions
+DeepL,Cologne,ashby,deepl
+Buynomics,Cologne,greenhouse,buynomics
+trivago,Duesseldorf,,trivago
+Cognigy,Duesseldorf,,cognigy
+auxmoney,Duesseldorf,,auxmoney
+METRO.digital,Duesseldorf,,metrodigital/metro
+sipgate,Duesseldorf,,sipgate
+Fashionette,Duesseldorf,,fashionette
+Douglas,Duesseldorf,,douglas
+Uniper,Duesseldorf,,uniper
+Henkel dx,Duesseldorf,,henkel
+Vodafone Germany,Duesseldorf,,vodafone
+C&A Tech,Duesseldorf,,canda
+REWE digital,Cologne,,rewedigital/rewe-digital
+Homelike,Cologne,,homelike
+Stroeer,Cologne,,stroeer
+Fond Of,Cologne,,fondof
+Giant Swarm,Cologne,,giantswarm
+Cologne Intelligence,Cologne,,cologneintelligence
+flaschenpost,Muenster,,flaschenpost
+zeb,Muenster,,zeb
+LeanIX,Bonn,,leanix
+Simon-Kucher,Bonn,,simonkucher
+Scopevisio,Bonn,,scopevisio
+DHL Data & Analytics,Bonn,,dhl
+Deutsche Telekom IT,Bonn,,telekom
+Ford Germany,Cologne,,ford
+LANXESS,Cologne,,lanxess
+Bayer Digital,Leverkusen,,bayer
+E.ON Digital Technology,Essen,,eon
+RWE Supply & Trading,Essen,,rwe
+Evonik Digital,Essen,,evonik
+thyssenkrupp Materials IoT,Essen,,thyssenkrupp
+Masterplan,Bochum,,masterplan
+G DATA,Bochum,,gdata
+PHYSEC,Bochum,,physec
+adesso,Dortmund,,adesso
+Materna,Dortmund,,materna
+Urlaubsguru,Holzwickede,,urlaubsguru
+Vorwerk Digital,Wuppertal,,vorwerk
+Grohe,Duesseldorf,,grohe
+Riverty,Guetersloh,,riverty
+Bertelsmann Data,Guetersloh,,bertelsmann
+Arvato Systems,Guetersloh,,arvato
+Miele Digital,Guetersloh,,miele
+Dr. Oetker Digital,Bielefeld,,oetkerdigital/oetker
+Staffbase,Chemnitz,,staffbase
+Spreadshirt (Spread Group),Leipzig,,spreadgroup/spreadshirt
+Unite (Mercateo),Leipzig,,unite/mercateo
+Rhebo,Leipzig,,rhebo
+Appsfactory,Leipzig,,appsfactory
+Sensape,Leipzig,,sensape
+Kiwigrid,Dresden,,kiwigrid
+Wandelbots,Dresden,,wandelbots
+Cloud&Heat,Dresden,,cloudandheat
+Morpheus Space,Dresden,,morpheusspace
+Sunfire,Dresden,,sunfire
+GlobalFoundries Dresden,Dresden,,globalfoundries
+Infineon Dresden,Dresden,,infineon
+Intershop,Jena,,intershop
+dotSource,Jena,,dotsource
+ePages,Jena,,epages
+Jenoptik,Jena,,jenoptik
+Paessler,Nuremberg,,paessler
+SUSE,Nuremberg,,suse
+NIQ / GfK,Nuremberg,,gfk/niq
+DATEV,Nuremberg,,datev
+Schaeffler Digital,Herzogenaurach,,schaeffler
+adidas,Herzogenaurach,,adidas
+PUMA,Herzogenaurach,,puma
+Siemens Healthineers,Erlangen,,siemenshealthineers
+Krones,Regensburg,,krones
+Vitesco Technologies,Regensburg,,vitesco
+va-Q-tec,Wuerzburg,,vaqtec
+Flyeralarm,Wuerzburg,,flyeralarm
+TUI Group,Hannover,,tui/tuigroup
+Hannover Re,Hannover,,hannoverre
+Continental,Hannover,,continental
+Sennheiser,Wedemark,,sennheiser
+WERTGARANTIE,Hannover,,wertgarantie
+Sartorius,Goettingen,,sartorius
+Ottobock,Duderstadt,,ottobock
+KWS,Einbeck,,kws
+CARIAD,Wolfsburg,,cariad
+OHB,Bremen,,ohb
+team neusta,Bremen,,neusta/teamneusta
+Centogene,Rostock,,centogene
+AIDA Cruises,Rostock,,aida
+Vater Group,Kiel,,vater
+CISPA,Saarbruecken,,cispa
+natif.ai,Saarbruecken,,natif/natifai
+DFKI,Kaiserslautern,,dfki
+Empolis,Kaiserslautern,,empolis
+Insiders Technologies,Kaiserslautern,,insiders/insiderstechnologies
+BioNTech,Mainz,,biontech
+Schott Digital,Mainz,,schott
+Boehringer Ingelheim,Ingelheim,,boehringeringelheim/boehringer
+EUMETSAT,Darmstadt,,eumetsat
+Roche Diagnostics,Mannheim,,roche
+John Deere,Mannheim,,johndeere
+ABB Germany,Mannheim,,abb
+BASF Digital,Ludwigshafen,,basf
+Freudenberg,Weinheim,,freudenberg
+Fuchs,Mannheim,,fuchs
+Bilfinger Digital,Mannheim,,bilfinger
+Thoughtworks Germany,Berlin,,thoughtworks
+codecentric,Solingen,,codecentric
+msg systems,Munich,,msg
+Reply Germany,Munich,,reply
+Ekimetrics,Berlin,lever,ekimetrics
+Capgemini Invent Germany,Berlin,,capgemini
+Accenture Germany,Frankfurt,,accenture
+IBM Germany,Ehningen,,ibm
+BCG X,Berlin,,bcgx/bcg
+QuantumBlack,Munich,,quantumblack/mckinsey
+Roland Berger,Munich,,rolandberger
+Oliver Wyman,Munich,,oliverwyman
+Kearney,Duesseldorf,,kearney
+Bain & Company,Munich,,bain
+Zeiss Digital Innovation,Dresden,,zeiss
+Carl Zeiss Meditec,Jena,,zeissmeditec
+Brainlab,Munich,,brainlab
+MTU Aero Engines,Munich,,mtu
+Siemens,Munich,,siemens
+BMW Group,Munich,,bmwgroup/bmw
+Allianz Technology,Munich,,allianz
+Munich Re,Munich,,munichre
+ProSiebenSat.1 Tech,Munich,,prosiebensat1
+Giesecke+Devrient,Munich,,gi-de/giesecke
+Rohde & Schwarz,Munich,,rohdeschwarz
+Knorr-Bremse Digital,Munich,,knorrbremse
+MAN Truck & Bus Digital,Munich,,man
+Apple Munich,Munich,,apple
+Google Germany,Munich,,google
+Microsoft Germany,Munich,,microsoft
+Amazon Germany,Berlin,,amazon
+NVIDIA Germany,Munich,,nvidia
+Intel Germany,Munich,,intel
+Arm Germany,Munich,,arm
+Qualcomm Germany,Munich,,qualcomm
+Huawei Research Munich,Munich,,huawei
+Salesforce Germany,Munich,,salesforce
+Oracle Germany,Munich,,oracle
+Workday Germany,Munich,,workday
+ServiceNow Germany,Munich,,servicenow
+Okta Germany,Munich,,okta
+Revolut Germany,Berlin,,revolut
+Checkout.com Germany,Berlin,,checkout/checkoutcom
+Mollie Germany,Munich,,mollie
+TikTok Germany,Berlin,,tiktok
+Meta Germany,Berlin,,meta
+Uber Germany,Berlin,,uber
+Tesla Germany,Gruenheide,,tesla
+Mercedes-Benz Tech Innovation,Ulm,,mbti/mercedesbenz
+Porsche Digital,Ludwigsburg,,porschedigital/porsche
+Volkswagen Group IT,Wolfsburg,,volkswagen
+Audi,Ingolstadt,,audi
+ZF Group,Friedrichshafen,,zf
+Airbus Germany,Hamburg,,airbus
+Lufthansa Group,Frankfurt,,lufthansa
+Deutsche Bahn / DB Systel,Frankfurt,,deutschebahn
+Deutsche Bank,Frankfurt,,deutschebank/db
+Commerzbank,Frankfurt,,commerzbank
+DZ BANK,Frankfurt,,dzbank
+KfW,Frankfurt,,kfw
+European Central Bank,Frankfurt,,ecb
+Deutsche Bundesbank,Frankfurt,,bundesbank
+EMBL,Heidelberg,workday,embl|wd103|EMBL
+DKFZ,Heidelberg,,dkfz
+Max Planck Society,Munich,,mpg
+Fraunhofer,Munich,,fraunhofer
+Helmholtz Munich,Munich,,helmholtzmunich
+Forschungszentrum Juelich,Juelich,,fzjuelich
+KIT,Karlsruhe,,kit
+DLR,Cologne,,dlr
+ESO,Garching,,eso
+ESA ESOC,Darmstadt,,esa
+European Patent Office,Munich,,epo
+Hasso Plattner Institute,Potsdam,,hpi
+SAP,Walldorf,,sap
+Zalando,Berlin,page,https://jobs.zalando.com/en/jobs?search=data https://jobs.zalando.com/en/jobs?search=scientist https://jobs.zalando.com/en/jobs?search=analyst https://jobs.zalando.com/en/jobs?search=junior
+Otto,Hamburg,,ottogroup
+Siemens Energy,Erlangen,,siemensenergy
+E.ON One,Munich,,eonone
+Vattenfall Germany,Berlin,,vattenfall
+50Hertz,Berlin,,50hertz
+Deutsche Kreditbank,Berlin,,dkb
+Berlin Brands Group,Berlin,,berlinbrandsgroup/bbg
+Sharpist,Berlin,,sharpist
+CoachHub,Berlin,,coachhub
+Simplesurance,Berlin,,simplesurance
+Lana Labs (Appian),Berlin,,lanalabs
+Ory,Munich,,ory
+Tilores,Berlin,,tilores
+Weights & Biases Germany,Berlin,,wandb
+OpenAI Germany,Munich,,openai
+ElevenLabs,Remote Germany,,elevenlabs
+Synthesia,Munich,,synthesia
+Telli,Berlin,,telli
+Knowunity,Berlin,,knowunity
+GoStudent Germany,Berlin,,gostudent
+Simpleclub,Munich,,simpleclub
+Tandem,Berlin,,tandem
+Lingoda,Berlin,,lingoda
+StudySmarter (Vaia),Munich,,studysmarter/vaia
+Elinvar,Berlin,,elinvar
+SCHUFA Tech,Wiesbaden,,schufa
+R+V Digital,Wiesbaden,,ruv
+Aareon,Mainz,,aareon
+Eurowings Digital,Cologne,,eurowingsdigital
+HRS Group,Cologne,,hrs
+Kaufland e-commerce,Cologne,,kauflandecommerce/kaufland
+Sixt Tech,Munich,,sixt
+Lidl e-commerce,Berlin,,lidlecommerce
+Mytheresa,Munich,,mytheresa
+Zooplus,Munich,,zooplus
+Thomann Tech,Burgebrach,,thomann
+Teufel,Berlin,,teufel
+Tonies,Duesseldorf,,tonies
+KoRo,Berlin,,koro
+Air Up,Munich,,airup
+yfood,Munich,,yfood
+Everdrop,Munich,,everdrop

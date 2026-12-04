@@ -1,0 +1,52 @@
+name: daily-watch
+
+on:
+  schedule:
+    - cron: "17 4 * * *"   # every day, about 05:17 or 06:17 German time
+  workflow_dispatch:        # "Run workflow" button
+    inputs:
+      page_url:
+        description: "Optional: read just this one career page now (leave empty for the full daily run)"
+        required: false
+        default: ""
+      use_browser:
+        description: "Tick if that page only shows jobs after it loads scripts"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install the browser (only when a page needs it)
+        run: |
+          if [ "${{ inputs.use_browser }}" = "true" ] || grep -q ",page_js," companies.csv; then
+            pip install --quiet playwright==1.49.1 && python -m playwright install --with-deps chromium
+          fi
+      - name: Read one page on request
+        if: ${{ inputs.page_url != '' }}
+        env:
+          PAGE_URL: ${{ inputs.page_url }}
+          USE_BROWSER: ${{ inputs.use_browser }}
+        run: |
+          mkdir -p results
+          if [ "$USE_BROWSER" = "true" ]; then FLAG="--js"; else FLAG=""; fi
+          python watch.py --page "$PAGE_URL" $FLAG | tee results/single_page.md
+      - name: Read all company job lists
+        if: ${{ inputs.page_url == '' }}
+        run: python watch.py
+      - name: Save the results
+        run: |
+          git config user.name "watchlist-bot"
+          git config user.email "watchlist-bot@users.noreply.github.com"
+          git add results state
+          git diff --cached --quiet || git commit -m "Results $(date -u +%F)"
+          git push
