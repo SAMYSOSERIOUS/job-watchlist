@@ -1,0 +1,583 @@
+# Which company job lists could be read, 2026-12-04
+
+238 of 577 readable.
+
+| Company | City | Status | Career page | Jobs | In Germany | Matching |
+|---|---|---|---|---|---|---|
+| 1KOMMA5 | Hamburg | ok | https://1komma5grad.jobs.personio.de | 350 | 256 | 2 |
+| 360T | Frankfurt | ok | https://360t.jobs.personio.de | 20 | 16 | 1 |
+| Ada Health | Berlin | ok | https://ada.jobs.personio.de | 1 | 0 | 0 |
+| adesso | Dortmund | ok | https://adesso.recruitee.com | 16 | 0 | 0 |
+| adjoe | Hamburg | ok | https://jobs.ashbyhq.com/adjoe | 40 | 27 | 1 |
+| Adjust | Berlin | ok | https://adjust.recruitee.com | 31 | 0 | 0 |
+| Adyen | Berlin | ok | https://job-boards.greenhouse.io/adyen | 249 | 7 | 0 |
+| Agicap | Berlin | ok | https://jobs.lever.co/agicap | 22 | 9 | 0 |
+| AIDA Cruises | Rostock | ok | https://jobs.ashbyhq.com/aida | 3 | 0 | 0 |
+| Aignostics | Berlin | ok (no open jobs) | https://aignostics.jobs.personio.de | 0 | 0 | 0 |
+| Air Up | Munich | ok | https://job-boards.greenhouse.io/airup | 1 | 1 | 0 |
+| Alasco | Munich | ok | https://jobs.lever.co/alasco | 1 | 0 | 0 |
+| Aleph Alpha | Heidelberg | ok | https://jobs.ashbyhq.com/alephalpha | 6 | 6 | 2 |
+| Almedia | Berlin | ok | https://jobs.ashbyhq.com/almedia | 36 | 23 | 5 |
+| Amazon Germany | Berlin | ok | https://amazon.jobs.personio.de | 3 | 0 | 0 |
+| Ankorstore | Berlin | ok | https://jobs.ashbyhq.com/ankorstore | 1 | 0 | 0 |
+| Appinio | Hamburg | ok | https://job-boards.greenhouse.io/appinio | 6 | 4 | 0 |
+| appliedAI Initiative | Munich | ok | https://appliedai.jobs.personio.de | 8 | 8 | 1 |
+| Arago | Frankfurt | ok | https://jobs.ashbyhq.com/arago | 13 | 0 | 0 |
+| Artefact Germany | Frankfurt | ok | https://job-boards.greenhouse.io/artefact | 84 | 7 | 5 |
+| AUTO1 Group | Berlin | ok | https://job-boards.greenhouse.io/auto1group | 480 | 207 | 0 |
+| Avi Medical | Munich | ok | https://job-boards.greenhouse.io/avimedical | 42 | 40 | 0 |
+| Babbel | Berlin | ok | https://jobs.ashbyhq.com/babbel | 9 | 6 | 0 |
+| Banxware | Berlin | ok | https://banxware.jobs.personio.de | 2 | 2 | 0 |
+| Bigpoint | Hamburg | ok | https://bigpoint.jobs.personio.de | 1 | 1 | 0 |
+| Billie | Berlin | ok | https://jobs.ashbyhq.com/billie | 2 | 2 | 0 |
+| Black Forest Labs | Freiburg | ok | https://jobs.ashbyhq.com/black-forest-labs | 21 | 15 | 1 |
+| Blacklane | Berlin | ok | https://job-boards.greenhouse.io/blacklane | 7 | 3 | 0 |
+| Blickfeld | Munich | ok | https://blickfeld.jobs.personio.de | 5 | 5 | 0 |
+| Blinkist | Berlin | ok (no open jobs) | https://apply.workable.com/blinkist | 0 | 0 | 0 |
+| Bolt | Berlin | ok (no open jobs) | https://jobs.ashbyhq.com/bolt | 0 | 0 | 0 |
+| Bosch | Stuttgart | ok | https://jobs.smartrecruiters.com/BoschGroup | 100 | 100 | 5 |
+| Brainlab | Munich | ok | https://jobs.smartrecruiters.com/brainlab | 33 | 33 | 0 |
+| Bunch | Berlin | ok | https://jobs.ashbyhq.com/bunch | 31 | 17 | 0 |
+| Buynomics | Cologne | ok | https://job-boards.greenhouse.io/buynomics | 21 | 3 | 0 |
+| Cambrium | Berlin | ok (no open jobs) | https://cambrium.jobs.personio.de | 0 | 0 | 0 |
+| Camunda | Berlin | ok | https://jobs.ashbyhq.com/camunda | 52 | 3 | 0 |
+| Capco | Frankfurt | ok | https://job-boards.greenhouse.io/capco | 716 | 68 | 11 |
+| Carbonfuture | Freiburg | ok (no open jobs) | https://carbonfuture.recruitee.com | 0 | 0 | 0 |
+| CarOnSale | Berlin | ok | https://job-boards.greenhouse.io/caronsale | 102 | 93 | 0 |
+| Celonis | Munich | ok | https://job-boards.greenhouse.io/celonis | 243 | 62 | 5 |
+| Celus | Munich | ok (no open jobs) | https://celus.jobs.personio.de | 0 | 0 | 0 |
+| Centogene | Rostock | ok | https://centogene.jobs.personio.de | 4 | 1 | 0 |
+| Choco | Berlin | ok | https://jobs.ashbyhq.com/choco | 1 | 0 | 0 |
+| Chrono24 | Karlsruhe | ok | https://chrono24.jobs.personio.de | 19 | 10 | 3 |
+| Circula | Berlin | ok (no open jobs) | https://circula.jobs.personio.de | 0 | 0 | 0 |
+| Clark | Frankfurt | ok | https://jobs.ashbyhq.com/clark | 7 | 0 | 0 |
+| Cloudflare | Munich | ok | https://job-boards.greenhouse.io/cloudflare | 538 | 0 | 0 |
+| codecentric | Solingen | ok | https://codecentric.jobs.personio.de | 15 | 15 | 4 |
+| collectAI | Hamburg | ok | https://collectai.jobs.personio.de | 1 | 1 | 0 |
+| Cologne Intelligence | Cologne | ok (no open jobs) | https://cologneintelligence.recruitee.com | 0 | 0 | 0 |
+| commercetools | Munich | ok | https://job-boards.greenhouse.io/commercetools | 27 | 11 | 0 |
+| Confluent | Berlin | ok (no open jobs) | https://jobs.ashbyhq.com/confluent | 0 | 0 | 0 |
+| Contentful | Berlin | ok | https://job-boards.greenhouse.io/contentful | 48 | 3 | 0 |
+| Continental | Hannover | ok | https://jobs.smartrecruiters.com/continental | 100 | 100 | 2 |
+| Crytek | Frankfurt | ok | https://jobs.lever.co/crytek | 8 | 7 | 0 |
+| Databricks | Berlin | ok | https://job-boards.greenhouse.io/databricks | 856 | 36 | 1 |
+| Dataiku | Munich | ok | https://job-boards.greenhouse.io/dataiku | 17 | 0 | 0 |
+| Deck13 | Frankfurt | ok | https://deck13.jobs.personio.de | 2 | 0 | 0 |
+| DeepL | Cologne | ok | https://jobs.ashbyhq.com/deepl | 9 | 2 | 0 |
+| deepset | Berlin | ok (no open jobs) | https://apply.workable.com/deepset | 0 | 0 | 0 |
+| Delivery Hero | Berlin | ok | https://jobs.smartrecruiters.com/DeliveryHero | 18 | 18 | 1 |
+| dida | Berlin | ok | https://dida.jobs.personio.de | 9 | 9 | 4 |
+| Doctolib | Berlin | ok | https://jobs.ashbyhq.com/doctolib | 137 | 65 | 0 |
+| Doctorly | Berlin | ok | https://doctorly.jobs.personio.de | 2 | 0 | 0 |
+| Dropbox Germany | Hamburg | ok | https://job-boards.greenhouse.io/dropbox | 73 | 0 | 0 |
+| E.ON Digital Technology | Essen | ok | https://jobs.ashbyhq.com/eon | 8 | 0 | 0 |
+| ecoworks | Berlin | ok | https://job-boards.greenhouse.io/ecoworks | 2 | 2 | 0 |
+| EGYM | Munich | ok | https://jobs.ashbyhq.com/egym | 48 | 38 | 0 |
+| Ekimetrics | Berlin | ok | https://jobs.lever.co/ekimetrics | 28 | 0 | 0 |
+| ElevenLabs | Remote Germany | ok | https://jobs.ashbyhq.com/elevenlabs | 96 | 9 | 1 |
+| Enpal | Berlin | ok | https://jobs.ashbyhq.com/enpal | 190 | 151 | 6 |
+| Epic Games | Berlin | ok | https://job-boards.greenhouse.io/epicgames | 122 | 0 | 0 |
+| ESO | Garching | ok | https://job-boards.greenhouse.io/eso | 10 | 0 | 0 |
+| Everdrop | Munich | ok | https://everdrop.recruitee.com | 10 | 10 | 0 |
+| Everphone | Berlin | ok | https://everphone.jobs.personio.de | 8 | 8 | 0 |
+| Fernride | Munich | ok (no open jobs) | https://job-boards.greenhouse.io/fernride | 0 | 0 | 0 |
+| FINN | Munich | ok | https://jobs.lever.co/finn | 31 | 28 | 0 |
+| Finoa | Berlin | ok (no open jobs) | https://finoa.jobs.personio.de | 0 | 0 | 0 |
+| flaconi | Berlin | ok | https://job-boards.greenhouse.io/flaconi | 16 | 16 | 1 |
+| Flink | Berlin | ok | https://jobs.ashbyhq.com/flink | 11 | 0 | 0 |
+| Flip | Stuttgart | ok | https://job-boards.greenhouse.io/flip | 15 | 0 | 0 |
+| Flix | Munich | ok | https://job-boards.greenhouse.io/flix | 177 | 60 | 2 |
+| Formo | Berlin | ok (no open jobs) | https://formo.recruitee.com | 0 | 0 | 0 |
+| Forto | Berlin | ok | https://jobs.ashbyhq.com/forto | 12 | 10 | 0 |
+| FREE NOW | Hamburg | ok | https://job-boards.greenhouse.io/freenow | 18 | 7 | 0 |
+| Freeletics | Munich | ok (no open jobs) | https://freeletics.jobs.personio.de | 0 | 0 | 0 |
+| Gemma Analytics | Berlin | ok (no open jobs) | https://gemma.jobs.personio.de | 0 | 0 | 0 |
+| GetYourGuide | Berlin | ok | https://jobs.ashbyhq.com/getyourguide | 67 | 47 | 0 |
+| GoStudent Germany | Berlin | ok | https://job-boards.greenhouse.io/gostudent | 24 | 4 | 1 |
+| Grover | Berlin | ok | https://job-boards.greenhouse.io/grover | 6 | 6 | 0 |
+| Gruner + Jahr / RTL Data | Hamburg | ok | https://rtl.recruitee.com | 3 | 0 | 0 |
+| Haufe Group | Freiburg | ok | https://jobs.smartrecruiters.com/haufegroup | 31 | 31 | 2 |
+| Hawk AI | Munich | ok | https://jobs.ashbyhq.com/hawk | 17 | 8 | 3 |
+| Heidelberg Engineering | Heidelberg | ok | https://heidelbergengineering.jobs.personio.de | 26 | 21 | 0 |
+| HelloFresh | Berlin | ok | https://job-boards.greenhouse.io/hellofresh | 359 | 85 | 1 |
+| Helsing | Munich | ok | https://job-boards.greenhouse.io/helsing | 173 | 126 | 7 |
+| HeyJobs | Berlin | ok (no open jobs) | https://jobs.ashbyhq.com/heyjobs | 0 | 0 | 0 |
+| Holidu | Munich | ok | https://jobs.ashbyhq.com/holidu | 23 | 6 | 0 |
+| home24 | Berlin | ok | https://jobs.smartrecruiters.com/home24 | 9 | 9 | 0 |
+| HRS Group | Cologne | ok | https://jobs.ashbyhq.com/hrs | 18 | 7 | 0 |
+| IDnow | Munich | ok | https://job-boards.greenhouse.io/idnow | 7 | 4 | 0 |
+| InnoGames | Hamburg | ok | https://jobs.lever.co/innogames | 4 | 4 | 0 |
+| inovex | Karlsruhe | ok | https://inovex.recruitee.com | 22 | 22 | 3 |
+| Instaffo | Heidelberg | ok | https://instaffo.jobs.personio.de | 6 | 6 | 0 |
+| Instagrid | Stuttgart | ok | https://instagrid.recruitee.com | 10 | 6 | 0 |
+| Intershop | Jena | ok | https://intershop.jobs.personio.de | 10 | 10 | 0 |
+| IQM Quantum Computers | Munich | ok | https://jobs.lever.co/iqm | 8 | 0 | 0 |
+| Isar Aerospace | Munich | ok | https://job-boards.greenhouse.io/isaraerospace | 139 | 114 | 0 |
+| Kaia Health | Munich | ok | https://jobs.smartrecruiters.com/kaiahealth | 2 | 2 | 0 |
+| KIT | Karlsruhe | ok | https://jobs.ashbyhq.com/kit | 9 | 0 | 0 |
+| Kiwigrid | Dresden | ok | https://kiwigrid.jobs.personio.de | 5 | 5 | 0 |
+| Klarna | Berlin | ok (no open jobs) | https://apply.workable.com/klarna | 0 | 0 | 0 |
+| Knowunity | Berlin | ok | https://jobs.ashbyhq.com/knowunity | 6 | 6 | 1 |
+| Kolibri Games | Berlin | ok | https://jobs.lever.co/kolibrigames | 4 | 4 | 0 |
+| KONUX | Munich | ok | https://job-boards.greenhouse.io/konux | 2 | 2 | 0 |
+| KoRo | Berlin | ok | https://jobs.ashbyhq.com/koro | 21 | 18 | 1 |
+| KWS | Einbeck | ok | https://kws.recruitee.com | 178 | 0 | 0 |
+| Langfuse | Berlin | ok (no open jobs) | https://jobs.ashbyhq.com/langfuse | 0 | 0 | 0 |
+| limehome | Munich | ok | https://limehome.recruitee.com | 19 | 14 | 0 |
+| LIQID | Berlin | ok (no open jobs) | https://liqid.jobs.personio.de | 0 | 0 | 0 |
+| Lovehoney Group | Berlin | ok | https://jobs.lever.co/lovehoneygroup | 33 | 15 | 1 |
+| Luminovo | Munich | ok | https://jobs.ashbyhq.com/luminovo | 7 | 7 | 1 |
+| MaibornWolff | Munich | ok (no open jobs) | https://maibornwolff.jobs.personio.de | 0 | 0 | 0 |
+| Marvel Fusion | Munich | ok | https://job-boards.greenhouse.io/marvelfusion | 23 | 23 | 2 |
+| Masterplan | Bochum | ok | https://masterplan.recruitee.com | 1 | 1 | 0 |
+| Merantix Momentum | Berlin | ok | https://merantix.jobs.personio.de | 8 | 7 | 1 |
+| Meta Germany | Berlin | ok | https://meta.recruitee.com | 1 | 0 | 0 |
+| METRO.digital | Duesseldorf | ok | https://job-boards.greenhouse.io/metro | 1 | 0 | 0 |
+| Mollie Germany | Munich | ok | https://jobs.ashbyhq.com/mollie | 46 | 1 | 0 |
+| Mondu | Berlin | ok (no open jobs) | https://apply.workable.com/mondu | 0 | 0 | 0 |
+| MongoDB | Berlin | ok | https://job-boards.greenhouse.io/mongodb | 428 | 12 | 0 |
+| Moonfare | Berlin | ok | https://job-boards.greenhouse.io/moonfare | 18 | 11 | 0 |
+| Morpheus Space | Dresden | ok (no open jobs) | https://morpheusspace.recruitee.com | 0 | 0 | 0 |
+| Moss | Berlin | ok | https://jobs.ashbyhq.com/moss | 32 | 24 | 1 |
+| N26 | Berlin | ok | https://job-boards.greenhouse.io/n26 | 27 | 16 | 1 |
+| n8n | Berlin | ok | https://jobs.ashbyhq.com/n8n | 83 | 48 | 1 |
+| NavVis | Munich | ok | https://job-boards.greenhouse.io/navvis | 25 | 19 | 1 |
+| Netlight | Munich | ok | https://jobs.lever.co/netlight | 39 | 18 | 2 |
+| Nintendo of Europe | Frankfurt | ok | https://job-boards.greenhouse.io/nintendo | 63 | 0 | 0 |
+| Okta Germany | Munich | ok | https://job-boards.greenhouse.io/okta | 367 | 2 | 0 |
+| Oliver Wyman | Munich | ok | https://jobs.lever.co/oliverwyman | 2 | 0 | 0 |
+| Olympus Europa | Hamburg | ok | https://jobs.ashbyhq.com/olympus | 2 | 0 | 0 |
+| Omio | Berlin | ok | https://jobs.smartrecruiters.com/omio | 2 | 2 | 0 |
+| OpenAI Germany | Munich | ok | https://jobs.ashbyhq.com/openai | 885 | 22 | 5 |
+| Orbem | Munich | ok | https://jobs.ashbyhq.com/orbem | 7 | 7 | 0 |
+| OroraTech | Munich | ok | https://ororatech.jobs.personio.de | 1 | 1 | 0 |
+| Ory | Munich | ok (no open jobs) | https://ory.jobs.personio.de | 0 | 0 | 0 |
+| Ostrom | Berlin | ok | https://jobs.ashbyhq.com/ostrom | 3 | 3 | 1 |
+| ottonova | Munich | ok | https://ottonova.jobs.personio.de | 10 | 10 | 0 |
+| PAIR Finance | Berlin | ok | https://pair.jobs.personio.de | 11 | 11 | 1 |
+| Palantir | Munich | ok | https://jobs.lever.co/palantir | 304 | 0 | 2 |
+| Parloa | Berlin | ok | https://jobs.ashbyhq.com/parloa | 42 | 24 | 1 |
+| Peregrine Technologies | Berlin | ok | https://job-boards.greenhouse.io/peregrine | 24 | 0 | 0 |
+| Personio | Munich | ok | https://personio.jobs.personio.de | 12 | 10 | 0 |
+| Pitch | Berlin | ok (no open jobs) | https://apply.workable.com/pitch | 0 | 0 | 0 |
+| Planet A Foods | Munich | ok | https://planetafoods.jobs.personio.de | 6 | 5 | 0 |
+| Planet Labs Germany | Berlin | ok | https://job-boards.greenhouse.io/planetlabs | 118 | 24 | 0 |
+| Pleo | Berlin | ok | https://jobs.ashbyhq.com/pleo | 20 | 5 | 1 |
+| Pliant | Berlin | ok | https://jobs.ashbyhq.com/pliant | 29 | 16 | 0 |
+| ProGlove | Munich | ok | https://proglove.jobs.personio.de | 7 | 6 | 0 |
+| Proxima Fusion | Munich | ok (no open jobs) | https://jobs.lever.co/proximafusion | 0 | 0 | 0 |
+| Qdrant | Berlin | ok (no open jobs) | https://apply.workable.com/qdrant | 0 | 0 | 0 |
+| Qonto | Berlin | ok | https://jobs.ashbyhq.com/qonto | 66 | 15 | 0 |
+| Raisin | Berlin | ok | https://job-boards.greenhouse.io/raisin | 34 | 25 | 0 |
+| Rasa | Berlin | ok | https://jobs.ashbyhq.com/rasa | 2 | 0 | 0 |
+| Ratepay | Berlin | ok (no open jobs) | https://ratepay.jobs.personio.de | 0 | 0 | 0 |
+| rebuy | Berlin | ok | https://rebuy.recruitee.com | 6 | 4 | 1 |
+| Reply Germany | Munich | ok | https://jobs.lever.co/reply | 42 | 0 | 0 |
+| ResearchGate | Berlin | ok | https://jobs.lever.co/researchgate | 1 | 1 | 0 |
+| Reverion | Munich | ok | https://reverion.jobs.personio.de | 28 | 11 | 0 |
+| Rewire | Heidelberg | ok | https://rewire.recruitee.com | 12 | 5 | 2 |
+| RobCo | Munich | ok | https://jobs.ashbyhq.com/robco | 33 | 24 | 0 |
+| Rocket Factory Augsburg | Augsburg | ok (no open jobs) | https://job-boards.greenhouse.io/rfa | 0 | 0 | 0 |
+| Roland Berger | Munich | ok | https://jobs.smartrecruiters.com/rolandberger | 58 | 58 | 2 |
+| SAS Institute Germany | Heidelberg | ok | https://job-boards.greenhouse.io/sas | 3 | 0 | 0 |
+| Scout24 | Berlin | ok | https://job-boards.greenhouse.io/Scout24 | 18 | 17 | 0 |
+| SellerX | Berlin | ok (no open jobs) | https://jobs.ashbyhq.com/sellerx | 0 | 0 | 0 |
+| Sereact | Stuttgart | ok | https://jobs.ashbyhq.com/sereact | 45 | 34 | 0 |
+| Sharpist | Berlin | ok | https://sharpist.recruitee.com | 6 | 6 | 0 |
+| Simon-Kucher | Bonn | ok (no open jobs) | https://simonkucher.recruitee.com | 0 | 0 | 0 |
+| sipgate | Duesseldorf | ok (no open jobs) | https://sipgate.jobs.personio.de | 0 | 0 | 0 |
+| Sixt Tech | Munich | ok | https://jobs.smartrecruiters.com/sixt | 100 | 100 | 1 |
+| SNOCKS | Mannheim | ok | https://snocks.jobs.personio.de | 7 | 6 | 0 |
+| Snowflake | Berlin | ok | https://jobs.ashbyhq.com/snowflake | 394 | 22 | 0 |
+| Solaris | Berlin | ok | https://job-boards.greenhouse.io/solarisbank | 16 | 16 | 0 |
+| Spendesk | Berlin | ok (no open jobs) | https://jobs.ashbyhq.com/spendesk | 0 | 0 | 0 |
+| Spreadshirt (Spread Group) | Leipzig | ok | https://spreadgroup.recruitee.com | 6 | 6 | 1 |
+| Spryker | Berlin | ok (no open jobs) | https://job-boards.greenhouse.io/spryker | 0 | 0 | 0 |
+| Staffbase | Chemnitz | ok | https://job-boards.greenhouse.io/staffbase | 25 | 13 | 0 |
+| Statista | Hamburg | ok | https://jobs.ashbyhq.com/statista | 20 | 15 | 5 |
+| statworx | Frankfurt | ok | https://statworx.jobs.personio.de | 21 | 21 | 9 |
+| Stripe | Berlin | ok | https://job-boards.greenhouse.io/stripe | 761 | 11 | 0 |
+| StudySmarter (Vaia) | Munich | ok | https://studysmarter.jobs.personio.de | 5 | 5 | 0 |
+| SumUp | Berlin | ok | https://job-boards.greenhouse.io/sumup | 349 | 31 | 1 |
+| Synthesia | Munich | ok | https://jobs.ashbyhq.com/synthesia | 21 | 4 | 0 |
+| Tacto | Munich | ok | https://jobs.ashbyhq.com/tacto | 28 | 26 | 1 |
+| tado | Munich | ok (no open jobs) | https://tado.jobs.personio.de | 0 | 0 | 0 |
+| Taktile | Berlin | ok | https://jobs.ashbyhq.com/taktile | 41 | 18 | 1 |
+| Tandem | Berlin | ok | https://tandem.jobs.personio.de | 2 | 1 | 0 |
+| Tanso | Munich | ok | https://tanso.jobs.personio.de | 6 | 6 | 1 |
+| Telli | Berlin | ok | https://jobs.ashbyhq.com/telli | 16 | 13 | 1 |
+| Thermondo | Berlin | ok | https://thermondo.jobs.personio.de | 198 | 94 | 0 |
+| Thoughtworks Germany | Berlin | ok | https://jobs.ashbyhq.com/thoughtworks | 37 | 0 | 0 |
+| TNG Technology Consulting | Munich | ok | https://tngtech.jobs.personio.de | 16 | 9 | 0 |
+| Tonies | Duesseldorf | ok | https://jobs.ashbyhq.com/tonies | 17 | 13 | 0 |
+| Tourlane | Berlin | ok | https://jobs.ashbyhq.com/tourlane | 2 | 2 | 0 |
+| tozero | Munich | ok | https://tozero.jobs.personio.de | 2 | 1 | 0 |
+| Trade Republic | Berlin | ok | https://job-boards.greenhouse.io/traderepublicbank | 40 | 7 | 1 |
+| Trawa | Berlin | ok | https://jobs.ashbyhq.com/trawa | 3 | 3 | 0 |
+| trivago | Duesseldorf | ok | https://job-boards.greenhouse.io/trivago | 17 | 17 | 2 |
+| TWAICE | Munich | ok | https://twaice.jobs.personio.de | 3 | 2 | 0 |
+| Twilio | Berlin | ok | https://job-boards.greenhouse.io/twilio | 108 | 0 | 0 |
+| Ubilabs | Hamburg | ok | https://ubilabs.jobs.personio.de | 1 | 1 | 0 |
+| Ubisoft Germany | Berlin | ok | https://jobs.smartrecruiters.com/Ubisoft2 | 2 | 2 | 0 |
+| Unzer | Heidelberg | ok | https://jobs.lever.co/unzer | 14 | 8 | 1 |
+| Upvest | Berlin | ok | https://jobs.ashbyhq.com/upvest | 32 | 28 | 0 |
+| Urlaubsguru | Holzwickede | ok | https://urlaubsguru.jobs.personio.de | 2 | 0 | 0 |
+| Userlane | Munich | ok | https://userlane.jobs.personio.de | 8 | 4 | 0 |
+| Vara | Berlin | ok (no open jobs) | https://vara.jobs.personio.de | 0 | 0 | 0 |
+| Vattenfall Germany | Berlin | ok | https://jobs.smartrecruiters.com/vattenfall | 70 | 70 | 2 |
+| Vay | Berlin | ok | https://job-boards.greenhouse.io/vay | 15 | 0 | 0 |
+| Vector Informatik | Stuttgart | ok | https://jobs.ashbyhq.com/vector | 2 | 0 | 0 |
+| Verivox | Heidelberg | ok | https://verivox.jobs.personio.de | 8 | 8 | 0 |
+| Vivid Money | Berlin | ok | https://vivid.jobs.personio.de | 17 | 3 | 0 |
+| Wandelbots | Dresden | ok | https://wandelbots.jobs.personio.de | 9 | 7 | 0 |
+| Westwing | Munich | ok | https://westwing.jobs.personio.de | 60 | 52 | 1 |
+| Wingcopter | Darmstadt | ok | https://wingcopter.jobs.personio.de | 7 | 0 | 0 |
+| Wolt | Berlin | ok | https://job-boards.greenhouse.io/wolt | 204 | 28 | 0 |
+| Wooga | Berlin | ok | https://job-boards.greenhouse.io/wooga | 3 | 3 | 1 |
+| Wunder Mobility | Hamburg | ok | https://jobs.smartrecruiters.com/wundermobility | 2 | 2 | 0 |
+| Wunderflats | Berlin | ok (no open jobs) | https://job-boards.greenhouse.io/wunderflats | 0 | 0 | 0 |
+| Xentral | Augsburg | ok | https://jobs.lever.co/xentral | 4 | 4 | 0 |
+| YAGER | Berlin | ok (no open jobs) | https://yager.jobs.personio.de | 0 | 0 | 0 |
+| Zalando | Berlin | ok | https://jobs.zalando.com/en/jobs?search=data | 4 | 2 | 2 |
+| Zeiss Digital Innovation | Dresden | ok | https://jobs.lever.co/zeiss | 3 | 0 | 0 |
+| Zenjob | Berlin | ok | https://jobs.ashbyhq.com/zenjob | 10 | 10 | 0 |
+| Zeotap | Berlin | ok | https://zeotap.recruitee.com | 1 | 0 | 0 |
+| 1&1 / GMX | Karlsruhe | not found |  | 0 | 0 | 0 |
+| 50Hertz | Berlin | not found |  | 0 | 0 | 0 |
+| Aareon | Mainz | not found |  | 0 | 0 | 0 |
+| ABB Germany | Mannheim | not found |  | 0 | 0 | 0 |
+| ABOUT YOU | Hamburg | not found |  | 0 | 0 | 0 |
+| Accenture Germany | Frankfurt | not found |  | 0 | 0 | 0 |
+| adidas | Herzogenaurach | not found |  | 0 | 0 | 0 |
+| Agile Robots | Munich | not found |  | 0 | 0 | 0 |
+| Airbus Germany | Hamburg | not found |  | 0 | 0 | 0 |
+| Aiven | Berlin | not found |  | 0 | 0 | 0 |
+| alcemy | Berlin | not found |  | 0 | 0 | 0 |
+| Alexander Thamm | Munich | not found |  | 0 | 0 | 0 |
+| Allianz Technology | Munich | not found |  | 0 | 0 | 0 |
+| Ameria | Heidelberg | not found |  | 0 | 0 | 0 |
+| Apple Munich | Munich | not found |  | 0 | 0 | 0 |
+| Appsfactory | Leipzig | not found |  | 0 | 0 | 0 |
+| Arm Germany | Munich | not found |  | 0 | 0 | 0 |
+| Arvato Systems | Guetersloh | not found |  | 0 | 0 | 0 |
+| ARX Robotics | Munich | not found |  | 0 | 0 | 0 |
+| Audi | Ingolstadt | not found |  | 0 | 0 | 0 |
+| auxmoney | Duesseldorf | not found |  | 0 | 0 | 0 |
+| Bain & Company | Munich | not found |  | 0 | 0 | 0 |
+| BASF Digital | Ludwigshafen | not found |  | 0 | 0 | 0 |
+| Bayer Digital | Leverkusen | not found |  | 0 | 0 | 0 |
+| BCG X | Berlin | not found |  | 0 | 0 | 0 |
+| Bechtle | Neckarsulm | not found |  | 0 | 0 | 0 |
+| Beiersdorf | Hamburg | not found |  | 0 | 0 | 0 |
+| Berlin Brands Group | Berlin | not found |  | 0 | 0 | 0 |
+| Bertelsmann Data | Guetersloh | not found |  | 0 | 0 | 0 |
+| Bilfinger Digital | Mannheim | not found |  | 0 | 0 | 0 |
+| BioNTech | Mainz | not found |  | 0 | 0 | 0 |
+| Blue Yonder | Karlsruhe | not found |  | 0 | 0 | 0 |
+| BMW Group | Munich | not found |  | 0 | 0 | 0 |
+| Boehringer Ingelheim | Ingelheim | not found |  | 0 | 0 | 0 |
+| Breuninger Digital | Stuttgart | not found |  | 0 | 0 | 0 |
+| BRYTER | Berlin | not found |  | 0 | 0 | 0 |
+| C&A Tech | Duesseldorf | not found |  | 0 | 0 | 0 |
+| Camelot ITLab | Mannheim | not found |  | 0 | 0 | 0 |
+| Candis | Berlin | not found |  | 0 | 0 | 0 |
+| Capgemini Invent Germany | Berlin | not found |  | 0 | 0 | 0 |
+| Cargonexx | Hamburg | not found |  | 0 | 0 | 0 |
+| CARIAD | Wolfsburg | not found |  | 0 | 0 | 0 |
+| Carl Zeiss Meditec | Jena | not found |  | 0 | 0 | 0 |
+| cellcentric | Stuttgart | not found |  | 0 | 0 | 0 |
+| CHECK24 | Munich | not found |  | 0 | 0 | 0 |
+| Checkout.com Germany | Berlin | not found |  | 0 | 0 | 0 |
+| CISPA | Saarbruecken | not found |  | 0 | 0 | 0 |
+| Cleanhub | Berlin | not found |  | 0 | 0 | 0 |
+| Cloud&Heat | Dresden | not found |  | 0 | 0 | 0 |
+| CoachHub | Berlin | not found |  | 0 | 0 | 0 |
+| Cognigy | Duesseldorf | not found |  | 0 | 0 | 0 |
+| Commerzbank | Frankfurt | not found |  | 0 | 0 | 0 |
+| constellr | Freiburg | not found |  | 0 | 0 | 0 |
+| CrateDB | Berlin | not found |  | 0 | 0 | 0 |
+| creditshelf | Frankfurt | not found |  | 0 | 0 | 0 |
+| CureVac | Tuebingen | not found |  | 0 | 0 | 0 |
+| d-fine | Frankfurt | not found |  | 0 | 0 | 0 |
+| Datawrapper | Berlin | not found |  | 0 | 0 | 0 |
+| DATEV | Nuremberg | not found |  | 0 | 0 | 0 |
+| deepc | Munich | not found |  | 0 | 0 | 0 |
+| DeepScenario | Stuttgart | not found |  | 0 | 0 | 0 |
+| Demodesk | Munich | not found |  | 0 | 0 | 0 |
+| DESY | Hamburg | not found |  | 0 | 0 | 0 |
+| Deutsche Bahn / DB Systel | Frankfurt | not found |  | 0 | 0 | 0 |
+| Deutsche Bank | Frankfurt | not found |  | 0 | 0 | 0 |
+| Deutsche Boerse Digital | Frankfurt | not found |  | 0 | 0 | 0 |
+| Deutsche Bundesbank | Frankfurt | not found |  | 0 | 0 | 0 |
+| Deutsche Familienversicherung | Frankfurt | not found |  | 0 | 0 | 0 |
+| Deutsche Kreditbank | Berlin | not found |  | 0 | 0 | 0 |
+| Deutsche Telekom IT | Bonn | not found |  | 0 | 0 | 0 |
+| DFKI | Kaiserslautern | not found |  | 0 | 0 | 0 |
+| DHL Data & Analytics | Bonn | not found |  | 0 | 0 | 0 |
+| DKFZ | Heidelberg | not found |  | 0 | 0 | 0 |
+| DLR | Cologne | not found |  | 0 | 0 | 0 |
+| dotSource | Jena | not found |  | 0 | 0 | 0 |
+| Dott | Berlin | not found |  | 0 | 0 | 0 |
+| Douglas | Duesseldorf | not found |  | 0 | 0 | 0 |
+| Dr. Oetker Digital | Bielefeld | not found |  | 0 | 0 | 0 |
+| Dynatrace Germany | Hamburg | not found |  | 0 | 0 | 0 |
+| DZ BANK | Frankfurt | not found |  | 0 | 0 | 0 |
+| E.ON One | Munich | not found |  | 0 | 0 | 0 |
+| ebm-papst neo | Dortmund | not found |  | 0 | 0 | 0 |
+| Ecosia | Berlin | not found |  | 0 | 0 | 0 |
+| Edgeless Systems | Bochum | not found |  | 0 | 0 | 0 |
+| ELEMENT Insurance | Berlin | not found |  | 0 | 0 | 0 |
+| Elinvar | Berlin | not found |  | 0 | 0 | 0 |
+| EMBL | Heidelberg | unreadable today | https://embl.wd103.myworkdayjobs.com/EMBL | 0 | 0 | 0 |
+| Emma Sleep | Frankfurt | not found |  | 0 | 0 | 0 |
+| Empolis | Kaiserslautern | not found |  | 0 | 0 | 0 |
+| Enapter | Berlin | not found |  | 0 | 0 | 0 |
+| ePages | Jena | not found |  | 0 | 0 | 0 |
+| Eppendorf | Hamburg | not found |  | 0 | 0 | 0 |
+| ESA ESOC | Darmstadt | not found |  | 0 | 0 | 0 |
+| EUMETSAT | Darmstadt | not found |  | 0 | 0 | 0 |
+| European Central Bank | Frankfurt | not found |  | 0 | 0 | 0 |
+| European Patent Office | Munich | not found |  | 0 | 0 | 0 |
+| European XFEL | Schenefeld | not found |  | 0 | 0 | 0 |
+| Eurowings Digital | Cologne | not found |  | 0 | 0 | 0 |
+| Evonik Digital | Essen | not found |  | 0 | 0 | 0 |
+| Evotec | Hamburg | not found |  | 0 | 0 | 0 |
+| Exporo | Hamburg | not found |  | 0 | 0 | 0 |
+| EXXETA | Karlsruhe | not found |  | 0 | 0 | 0 |
+| Exyte | Stuttgart | not found |  | 0 | 0 | 0 |
+| Facelift | Hamburg | not found |  | 0 | 0 | 0 |
+| Fashionette | Duesseldorf | not found |  | 0 | 0 | 0 |
+| Festo | Esslingen | not found |  | 0 | 0 | 0 |
+| Fielmann Digital | Hamburg | not found |  | 0 | 0 | 0 |
+| Finanz Informatik | Frankfurt | not found |  | 0 | 0 | 0 |
+| Fintiba | Frankfurt | not found |  | 0 | 0 | 0 |
+| flaschenpost | Muenster | not found |  | 0 | 0 | 0 |
+| Flyeralarm | Wuerzburg | not found |  | 0 | 0 | 0 |
+| Fond Of | Cologne | not found |  | 0 | 0 | 0 |
+| Ford Germany | Cologne | not found |  | 0 | 0 | 0 |
+| Forschungszentrum Juelich | Juelich | not found |  | 0 | 0 | 0 |
+| Fospha | Berlin | not found |  | 0 | 0 | 0 |
+| Franka Robotics | Munich | not found |  | 0 | 0 | 0 |
+| Fraunhofer | Munich | not found |  | 0 | 0 | 0 |
+| freiheit.com | Hamburg | not found |  | 0 | 0 | 0 |
+| Fresenius Digital Technology | Bad Homburg | not found |  | 0 | 0 | 0 |
+| Freudenberg | Weinheim | not found |  | 0 | 0 | 0 |
+| Fuchs | Mannheim | not found |  | 0 | 0 | 0 |
+| G DATA | Bochum | not found |  | 0 | 0 | 0 |
+| Gameforge | Karlsruhe | not found |  | 0 | 0 | 0 |
+| Getsafe | Heidelberg | not found |  | 0 | 0 | 0 |
+| GFT Technologies | Stuttgart | not found |  | 0 | 0 | 0 |
+| Giant Swarm | Cologne | not found |  | 0 | 0 | 0 |
+| Giesecke+Devrient | Munich | not found |  | 0 | 0 | 0 |
+| GlobalFoundries Dresden | Dresden | not found |  | 0 | 0 | 0 |
+| Goodgame Studios | Hamburg | not found |  | 0 | 0 | 0 |
+| Google Germany | Munich | not found |  | 0 | 0 | 0 |
+| Grohe | Duesseldorf | not found |  | 0 | 0 | 0 |
+| Hannover Re | Hannover | not found |  | 0 | 0 | 0 |
+| Hapag-Lloyd | Hamburg | not found |  | 0 | 0 | 0 |
+| Hasso Plattner Institute | Potsdam | not found |  | 0 | 0 | 0 |
+| Helmholtz Munich | Munich | not found |  | 0 | 0 | 0 |
+| Henkel dx | Duesseldorf | not found |  | 0 | 0 | 0 |
+| Hensoldt | Ulm | not found |  | 0 | 0 | 0 |
+| Hermes Germany | Hamburg | not found |  | 0 | 0 | 0 |
+| heycar | Berlin | not found |  | 0 | 0 | 0 |
+| Homelike | Cologne | not found |  | 0 | 0 | 0 |
+| Honda R&D Europe | Offenbach | not found |  | 0 | 0 | 0 |
+| Huawei Research Munich | Munich | not found |  | 0 | 0 | 0 |
+| HubSpot | Berlin | not found |  | 0 | 0 | 0 |
+| Hypoport | Berlin | not found |  | 0 | 0 | 0 |
+| Hyundai Motor Europe | Offenbach | not found |  | 0 | 0 | 0 |
+| IBM Germany | Ehningen | not found |  | 0 | 0 | 0 |
+| idealo | Berlin | not found |  | 0 | 0 | 0 |
+| Infineon Dresden | Dresden | not found |  | 0 | 0 | 0 |
+| ING Germany | Frankfurt | not found |  | 0 | 0 | 0 |
+| Insiders Technologies | Kaiserslautern | not found |  | 0 | 0 | 0 |
+| Intel Germany | Munich | not found |  | 0 | 0 | 0 |
+| Jenoptik | Jena | not found |  | 0 | 0 | 0 |
+| Jimdo | Hamburg | not found |  | 0 | 0 | 0 |
+| Jina AI | Berlin | not found |  | 0 | 0 | 0 |
+| John Deere | Mannheim | not found |  | 0 | 0 | 0 |
+| Just Eat Takeaway (Lieferando) | Berlin | not found |  | 0 | 0 | 0 |
+| Kaufland e-commerce | Cologne | not found |  | 0 | 0 | 0 |
+| Kearney | Duesseldorf | not found |  | 0 | 0 | 0 |
+| Keen Games | Frankfurt | not found |  | 0 | 0 | 0 |
+| Kenbun | Karlsruhe | not found |  | 0 | 0 | 0 |
+| KfW | Frankfurt | not found |  | 0 | 0 | 0 |
+| Kittl | Berlin | not found |  | 0 | 0 | 0 |
+| Klima | Berlin | not found |  | 0 | 0 | 0 |
+| Knorr-Bremse Digital | Munich | not found |  | 0 | 0 | 0 |
+| Kontist | Berlin | not found |  | 0 | 0 | 0 |
+| Krones | Regensburg | not found |  | 0 | 0 | 0 |
+| Kuehne+Nagel Germany | Hamburg | not found |  | 0 | 0 | 0 |
+| KUKA | Augsburg | not found |  | 0 | 0 | 0 |
+| Lakera | Munich | not found |  | 0 | 0 | 0 |
+| Lana Labs (Appian) | Berlin | not found |  | 0 | 0 | 0 |
+| LANXESS | Cologne | not found |  | 0 | 0 | 0 |
+| LeanIX | Bonn | not found |  | 0 | 0 | 0 |
+| Leapsome | Berlin | not found |  | 0 | 0 | 0 |
+| Lengoo | Berlin | not found |  | 0 | 0 | 0 |
+| Lichtblick eMobility | Berlin | not found |  | 0 | 0 | 0 |
+| Lidl Digital | Neckarsulm | not found |  | 0 | 0 | 0 |
+| Lidl e-commerce | Berlin | not found |  | 0 | 0 | 0 |
+| Lingoda | Berlin | not found |  | 0 | 0 | 0 |
+| LiveEO | Berlin | not found |  | 0 | 0 | 0 |
+| Lufthansa Group | Frankfurt | not found |  | 0 | 0 | 0 |
+| Lufthansa Industry Solutions | Frankfurt | not found |  | 0 | 0 | 0 |
+| Lufthansa Technik | Hamburg | not found |  | 0 | 0 | 0 |
+| Mackevision (Accenture Song) | Stuttgart | not found |  | 0 | 0 | 0 |
+| Mambu | Berlin | not found |  | 0 | 0 | 0 |
+| MAN Truck & Bus Digital | Munich | not found |  | 0 | 0 | 0 |
+| Marley Spoon | Berlin | not found |  | 0 | 0 | 0 |
+| Materna | Dortmund | not found |  | 0 | 0 | 0 |
+| Max Planck Society | Munich | not found |  | 0 | 0 | 0 |
+| Mercedes-Benz Tech Innovation | Ulm | not found |  | 0 | 0 | 0 |
+| Merck Group | Darmstadt | not found |  | 0 | 0 | 0 |
+| Microsoft Germany | Munich | not found |  | 0 | 0 | 0 |
+| Miele Digital | Guetersloh | not found |  | 0 | 0 | 0 |
+| MILES Mobility | Berlin | not found |  | 0 | 0 | 0 |
+| Mister Spex | Berlin | not found |  | 0 | 0 | 0 |
+| Molecular Health | Heidelberg | not found |  | 0 | 0 | 0 |
+| momox | Berlin | not found |  | 0 | 0 | 0 |
+| Moody's Germany | Frankfurt | not found |  | 0 | 0 | 0 |
+| Motius | Munich | not found |  | 0 | 0 | 0 |
+| MOTOR Ai | Berlin | not found |  | 0 | 0 | 0 |
+| msg systems | Munich | not found |  | 0 | 0 | 0 |
+| MTU Aero Engines | Munich | not found |  | 0 | 0 | 0 |
+| Munich Re | Munich | not found |  | 0 | 0 | 0 |
+| Mytheresa | Munich | not found |  | 0 | 0 | 0 |
+| natif.ai | Saarbruecken | not found |  | 0 | 0 | 0 |
+| Nect | Hamburg | not found |  | 0 | 0 | 0 |
+| New Work SE (XING) | Hamburg | not found |  | 0 | 0 | 0 |
+| NIQ / GfK | Nuremberg | not found |  | 0 | 0 | 0 |
+| Nordex | Hamburg | not found |  | 0 | 0 | 0 |
+| Novatec | Stuttgart | not found |  | 0 | 0 | 0 |
+| NVIDIA Germany | Munich | not found |  | 0 | 0 | 0 |
+| Nyonic | Berlin | not found |  | 0 | 0 | 0 |
+| Octopus Energy Germany | Munich | not found |  | 0 | 0 | 0 |
+| OHB | Bremen | not found |  | 0 | 0 | 0 |
+| Opel Stellantis | Ruesselsheim | not found |  | 0 | 0 | 0 |
+| Oracle Germany | Munich | not found |  | 0 | 0 | 0 |
+| osapiens | Mannheim | not found |  | 0 | 0 | 0 |
+| Otto | Hamburg | not found |  | 0 | 0 | 0 |
+| Otto Group one.O | Hamburg | not found |  | 0 | 0 | 0 |
+| Ottobock | Duderstadt | not found |  | 0 | 0 | 0 |
+| Outfittery | Berlin | not found |  | 0 | 0 | 0 |
+| Paessler | Nuremberg | not found |  | 0 | 0 | 0 |
+| parcelLab | Munich | not found |  | 0 | 0 | 0 |
+| paretos | Heidelberg | not found |  | 0 | 0 | 0 |
+| ParshipMeet Group | Hamburg | not found |  | 0 | 0 | 0 |
+| Patient21 | Berlin | not found |  | 0 | 0 | 0 |
+| Payhawk | Berlin | not found |  | 0 | 0 | 0 |
+| Payone | Frankfurt | not found |  | 0 | 0 | 0 |
+| PHYSEC | Bochum | not found |  | 0 | 0 | 0 |
+| Pina Earth | Munich | not found |  | 0 | 0 | 0 |
+| Plan A | Berlin | not found |  | 0 | 0 | 0 |
+| planqc | Munich | not found |  | 0 | 0 | 0 |
+| Porsche Digital | Ludwigsburg | not found |  | 0 | 0 | 0 |
+| Procter & Gamble Germany | Schwalbach | not found |  | 0 | 0 | 0 |
+| Productsup | Berlin | not found |  | 0 | 0 | 0 |
+| ProSiebenSat.1 Tech | Munich | not found |  | 0 | 0 | 0 |
+| PUMA | Herzogenaurach | not found |  | 0 | 0 | 0 |
+| Qualcomm Germany | Munich | not found |  | 0 | 0 | 0 |
+| QuantCo | Munich | not found |  | 0 | 0 | 0 |
+| quantilope | Hamburg | not found |  | 0 | 0 | 0 |
+| Quantum Systems | Munich | not found |  | 0 | 0 | 0 |
+| QuantumBlack | Munich | not found |  | 0 | 0 | 0 |
+| R+V Digital | Wiesbaden | not found |  | 0 | 0 | 0 |
+| Raisin Bank | Frankfurt | not found |  | 0 | 0 | 0 |
+| Razor Group | Berlin | not found |  | 0 | 0 | 0 |
+| Remerge | Berlin | not found |  | 0 | 0 | 0 |
+| Revolut Germany | Berlin | not found |  | 0 | 0 | 0 |
+| REWE digital | Cologne | not found |  | 0 | 0 | 0 |
+| Rhebo | Leipzig | not found |  | 0 | 0 | 0 |
+| Riverty | Guetersloh | not found |  | 0 | 0 | 0 |
+| Roche Diagnostics | Mannheim | not found |  | 0 | 0 | 0 |
+| Rohde & Schwarz | Munich | not found |  | 0 | 0 | 0 |
+| RWE Supply & Trading | Essen | not found |  | 0 | 0 | 0 |
+| Salesforce Germany | Munich | not found |  | 0 | 0 | 0 |
+| Samsung Electronics Germany | Schwalbach | not found |  | 0 | 0 | 0 |
+| Sanofi Digital Frankfurt | Frankfurt | not found |  | 0 | 0 | 0 |
+| SAP | Walldorf | not found |  | 0 | 0 | 0 |
+| Sartorius | Goettingen | not found |  | 0 | 0 | 0 |
+| Scalable Capital | Munich | not found |  | 0 | 0 | 0 |
+| Schaeffler Digital | Herzogenaurach | not found |  | 0 | 0 | 0 |
+| Schott Digital | Mainz | not found |  | 0 | 0 | 0 |
+| SCHUFA Tech | Wiesbaden | not found |  | 0 | 0 | 0 |
+| Schwarz Corporate Solutions | Neckarsulm | not found |  | 0 | 0 | 0 |
+| Schwarz Digits | Neckarsulm | not found |  | 0 | 0 | 0 |
+| Scope Group | Frankfurt | not found |  | 0 | 0 | 0 |
+| Scopevisio | Bonn | not found |  | 0 | 0 | 0 |
+| Senacor | Frankfurt | not found |  | 0 | 0 | 0 |
+| sennder | Berlin | not found |  | 0 | 0 | 0 |
+| Sennheiser | Wedemark | not found |  | 0 | 0 | 0 |
+| Sensape | Leipzig | not found |  | 0 | 0 | 0 |
+| ServiceNow Germany | Munich | not found |  | 0 | 0 | 0 |
+| Shopify | Berlin | not found |  | 0 | 0 | 0 |
+| SICK AG | Waldkirch | not found |  | 0 | 0 | 0 |
+| Siemens | Munich | not found |  | 0 | 0 | 0 |
+| Siemens Energy | Erlangen | not found |  | 0 | 0 | 0 |
+| Siemens Healthineers | Erlangen | not found |  | 0 | 0 | 0 |
+| Simpleclub | Munich | not found |  | 0 | 0 | 0 |
+| Simplesurance | Berlin | not found |  | 0 | 0 | 0 |
+| smava | Berlin | not found |  | 0 | 0 | 0 |
+| Software AG | Darmstadt | not found |  | 0 | 0 | 0 |
+| sonnen | Wildpoldsried | not found |  | 0 | 0 | 0 |
+| SoundCloud | Berlin | not found |  | 0 | 0 | 0 |
+| Springer Nature | Heidelberg | not found |  | 0 | 0 | 0 |
+| STACKIT | Neckarsulm | not found |  | 0 | 0 | 0 |
+| Stroeer | Cologne | not found |  | 0 | 0 | 0 |
+| Stylight | Munich | not found |  | 0 | 0 | 0 |
+| Sunfire | Dresden | not found |  | 0 | 0 | 0 |
+| Sunhat | Cologne | not found |  | 0 | 0 | 0 |
+| SUSE | Nuremberg | not found |  | 0 | 0 | 0 |
+| Taxdoo | Hamburg | not found |  | 0 | 0 | 0 |
+| Taxfix | Berlin | not found |  | 0 | 0 | 0 |
+| Tchibo | Hamburg | not found |  | 0 | 0 | 0 |
+| team neusta | Bremen | not found |  | 0 | 0 | 0 |
+| TeamViewer | Goeppingen | not found |  | 0 | 0 | 0 |
+| Tesla Germany | Gruenheide | not found |  | 0 | 0 | 0 |
+| Testo | Titisee-Neustadt | not found |  | 0 | 0 | 0 |
+| Teufel | Berlin | not found |  | 0 | 0 | 0 |
+| The Exploration Company | Munich | not found |  | 0 | 0 | 0 |
+| Thieme | Stuttgart | not found |  | 0 | 0 | 0 |
+| thingsTHINKING | Karlsruhe | not found |  | 0 | 0 | 0 |
+| Thomann Tech | Burgebrach | not found |  | 0 | 0 | 0 |
+| thyssenkrupp Materials IoT | Essen | not found |  | 0 | 0 | 0 |
+| Tibber | Berlin | not found |  | 0 | 0 | 0 |
+| TikTok Germany | Berlin | not found |  | 0 | 0 | 0 |
+| Tilores | Berlin | not found |  | 0 | 0 | 0 |
+| Tiplu | Hamburg | not found |  | 0 | 0 | 0 |
+| TRUMPF | Ditzingen | not found |  | 0 | 0 | 0 |
+| TUI Group | Hannover | not found |  | 0 | 0 | 0 |
+| Uber Germany | Berlin | not found |  | 0 | 0 | 0 |
+| Uniper | Duesseldorf | not found |  | 0 | 0 | 0 |
+| Unit8 | Frankfurt | not found |  | 0 | 0 | 0 |
+| Unite (Mercateo) | Leipzig | not found |  | 0 | 0 | 0 |
+| Unity | Berlin | not found |  | 0 | 0 | 0 |
+| UP42 | Berlin | not found |  | 0 | 0 | 0 |
+| Urban Sports Club | Berlin | not found |  | 0 | 0 | 0 |
+| Usercentrics | Munich | not found |  | 0 | 0 | 0 |
+| va-Q-tec | Wuerzburg | not found |  | 0 | 0 | 0 |
+| Vater Group | Kiel | not found |  | 0 | 0 | 0 |
+| Vectornator (Linearity) | Berlin | not found |  | 0 | 0 | 0 |
+| Vitesco Technologies | Regensburg | not found |  | 0 | 0 | 0 |
+| Vodafone Germany | Duesseldorf | not found |  | 0 | 0 | 0 |
+| Volkswagen Group IT | Wolfsburg | not found |  | 0 | 0 | 0 |
+| Volocopter | Bruchsal | not found |  | 0 | 0 | 0 |
+| Vorwerk Digital | Wuppertal | not found |  | 0 | 0 | 0 |
+| Wayfair | Berlin | not found |  | 0 | 0 | 0 |
+| wefox | Berlin | not found |  | 0 | 0 | 0 |
+| Weights & Biases Germany | Berlin | not found |  | 0 | 0 | 0 |
+| WERTGARANTIE | Hannover | not found |  | 0 | 0 | 0 |
+| Wonder (workflow) | Berlin | not found |  | 0 | 0 | 0 |
+| Workday Germany | Munich | not found |  | 0 | 0 | 0 |
+| WorkMotion | Berlin | not found |  | 0 | 0 | 0 |
+| Worldline Germany | Frankfurt | not found |  | 0 | 0 | 0 |
+| Wuerth IT | Kuenzelsau | not found |  | 0 | 0 | 0 |
+| Xayn | Berlin | not found |  | 0 | 0 | 0 |
+| yfood | Munich | not found |  | 0 | 0 | 0 |
+| zeb | Muenster | not found |  | 0 | 0 | 0 |
+| Zendesk | Berlin | not found |  | 0 | 0 | 0 |
+| ZF Group | Friedrichshafen | not found |  | 0 | 0 | 0 |
+| Zolar | Berlin | not found |  | 0 | 0 | 0 |
+| Zooplus | Munich | not found |  | 0 | 0 | 0 |
