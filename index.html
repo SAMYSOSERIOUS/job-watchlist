@@ -88,7 +88,7 @@ details p{margin:8px 0 0;color:var(--body2);white-space:pre-wrap;max-height:280p
       <div class="field"><span>Show</span>
         <button class="pill" id="f-new" aria-pressed="false">New today only</button>
         <button class="pill" id="f-en" aria-pressed="false">English ad, no German required</button>
-        <button class="pill" id="f-hide" aria-pressed="true">Hide jobs marked as done</button>
+        <button class="pill" id="f-hide" aria-pressed="true">Hide done and already applied</button>
       </div>
       <p class="hint">The score is a rough first sort. Paste a job to Claude for the full grading before applying.</p>
     </aside>
@@ -108,7 +108,7 @@ const englishOk = j => j.language === "en" && j.german !== "required";
 const on = id => $(id).getAttribute("aria-pressed") === "true";
 const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "#";
 function tagClass(f){
-  if (/German required|asks \d+\+ years|ad in German|old posting/.test(f)) return "bad";
+  if (/German required|asks \d+\+ years|ad in German|old posting|months ago|applied|rejected|do-not-apply|re-applying/.test(f)) return "bad";
   if (/asks 2 years|not read|German a plus/.test(f)) return "warn";
   if (/junior|English|posted|outside|unusual/.test(f)) return "good";
   return "";
@@ -131,7 +131,7 @@ function render(){
   $("minv").textContent = min;
   const shown = jobs.filter(j => j.score >= min && (!q || (j.title + " " + j.company).toLowerCase().includes(q)) &&
     (!city || cityOf(j) === city) && (!src || srcOf(j) === src) && (!on("f-new") || j.new_today) &&
-    (!on("f-en") || englishOk(j)) && (!on("f-hide") || !done[j.url]));
+    (!on("f-en") || englishOk(j)) && (!on("f-hide") || !(done[j.url] || j.handled)));
   $("h-count").textContent = shown.length;
   $("count").textContent = `Showing ${shown.length} of ${jobs.length} jobs`;
   $("list").innerHTML = shown.length ? shown.map((j, i) => {

@@ -287,7 +287,7 @@ def read_page(urls, use_browser=False):
             href, inner = m.group(1), m.group(2)
             # the text between this link and the next one usually holds the city
             after = re.split(r"<a\b", body[m.end():m.end() + 400], maxsplit=1, flags=re.I)[0]
-            title = strip_html(inner)
+            title = re.split(r"\s*\.\s+\.", strip_html(inner))[0].strip(" .")
             if not (8 <= len(title) <= 140) or not RELEVANT_RE.search(title):
                 continue
             link = urllib.parse.urljoin(url, html.unescape(href))
@@ -342,12 +342,17 @@ RELEVANT_RE = re.compile(
     r"\b(data|daten\w*|\w*analyst\w*|analytics|analytic|\w*analytiker\w*|scientist|science|"
     r"machine learning|ml|mlops|ai|ki|llm|nlp|genai|bi|business intelligence|insights?|"
     r"quantitative|quant|statistic\w*|statistik\w*|research engineer|applied scientist|"
-    r"forward deployed|decision|algorithm\w*|forecast\w*|pricing|modell?ing)\b", re.I)
+    r"forward deployed)\b", re.I)
 OFFTOPIC_RE = re.compile(
     r"\b(sales|account executive|account manager|recruit\w*|counsel|legal|lawyer|jurist\w*|"
     r"data protection|datenschutz\w*|privacy|payroll|customer success|customer support|"
     r"office manager|accountant|buchhalt\w*|marketing manager|data entry|datenerfass\w*|"
-    r"data cent(er|re)|rechenzentrum|electrician|technician|techniker)\b", re.I)
+    r"data cent(er|re)s?|rechenzentrum|electrician|technician|techniker|business development|"
+    r"representative|bdr|sdr|creative|video|talent|people|hr|co-?founder|founder|cto|ceo|planner|"
+    r"migration|product owner|product manager|site reliability|sre|laser|radar|flight|freelance\w*|"
+    r"partnerships?|gtm|investment|investor|controller|controlling|vertrieb\w*|einkauf\w*|"
+    r"designer|copywriter|content|social media|community|events?|visiting|talent pool|"
+    r"security controls|compliance|audit\w*|tax|steuer\w*)\b", re.I)
 SENIOR_RE = re.compile(
     r"\b(senior|sr|staff|principal|lead|head|director|vp|vice president|manager|architect|"
     r"expert|experte|teamlead|team lead|teamleiter\w*|leiter\w*|leitung|chief|professor)\b", re.I)
@@ -356,9 +361,9 @@ JUNIOR_RE = re.compile(
     r"\b(junior|jr|graduate|trainee|associate|entry|entry-level|berufseinsteiger\w*|"
     r"early career|new grad|absolvent\w*|young professional)\b", re.I)
 ENROL_RE = re.compile(
-    r"\b(intern|interns|internship|praktik\w*|werkstudent\w*|working student|student|students|"
-    r"thesis|abschlussarbeit|masterarbeit|bachelorarbeit|phd|doktorand\w*|apprentice\w*|"
-    r"ausbildung|azubi|dual\w* stud\w*)\b", re.I)
+    r"\b(intern|interns|internship|\w*praktik\w*|\w*werkstudent\w*|working student|\w*student\w*|"
+    r"thesis|\w*abschlussarbeit\w*|\w*masterarbeit\w*|\w*bachelorarbeit\w*|phd|doktorand\w*|promotion|"
+    r"apprentice\w*|ausbildung|azubi|dual\w*|postdoc\w*)\b", re.I)
 COMMON_TITLE_RE = re.compile(r"\b(data scientist|data analyst|data engineer|machine learning engineer|ml engineer|ai engineer)\b", re.I)
 
 DE_WORDS = re.compile(r"\b(und|der|die|das|wir|mit|für|dich|deine|sie|ihre|eine|bei|uns|oder|sowie|kenntnisse)\b", re.I)
@@ -418,7 +423,8 @@ def assess(j, company, city):
         return None
 
     desc = j["desc"]
-    lang = language_of(desc) or ("de" if re.search(r"\(m/w/d\)|\(w/m/d\)", title) else "")
+    marker = re.search(r"\(((?:[a-z]|div\.?)(?:/(?:[a-z]|div\.?)){2})\)", title, re.I)
+    lang = language_of(desc) or ("de" if marker and "w" in marker.group(1).lower() else "")
     german = "required" if lang == "de" else german_needed(desc)
     years = years_asked(desc)
     age = (TODAY - dt.date.fromisoformat(j["posted"])).days if j["posted"] else None
@@ -436,8 +442,10 @@ def assess(j, company, city):
             score += 12; flags.append("posted this week")
         elif age <= 14:
             score += 5
+        elif age > 120:
+            score -= 30; flags.append("posted over 4 months ago")
         elif age > 45:
-            score -= 10; flags.append("old posting")
+            score -= 15; flags.append("old posting")
     if lang == "en":
         score += 10; flags.append("ad in English")
     elif lang == "de":
@@ -497,13 +505,13 @@ def board_arbeitnow():
 
 def board_arbeitsagentur():
     """The Federal Employment Agency's public job search (largest job list in Germany)."""
-    out, seen, failed = [], set(), 0
+    out, seen, failed, last_status = [], set(), 0, None
     for term in BA_TERMS:
         q = urllib.parse.urlencode({"was": term, "size": 100, "page": 1, "veroeffentlichtseit": 7, "angebotsart": 1})
         st, body = fetch("https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobs?" + q,
                          headers={"X-API-Key": "jobboerse-jobsuche"})
         if st != 200:
-            failed += 1
+            failed += 1; last_status = st
             continue
         try:
             items = json.loads(body).get("stellenangebote") or []
@@ -520,7 +528,8 @@ def board_arbeitsagentur():
             out.append((j.get("arbeitgeber") or "?",
                         job(j.get("titel"), loc, f"https://www.arbeitsagentur.de/jobsuche/jobdetail/{ref}",
                             j.get("aktuelleVeroeffentlichungsdatum"), "")))
-    return out, f"{len(out)} listings from {len(BA_TERMS) - failed} of {len(BA_TERMS)} searches"
+    why = f" (last error code {last_status})" if failed else ""
+    return out, f"{len(out)} listings from {len(BA_TERMS) - failed} of {len(BA_TERMS)} searches{why}"
 
 
 BOARDS = {"Arbeitnow": board_arbeitnow, "Bundesagentur fuer Arbeit": board_arbeitsagentur}
@@ -652,11 +661,16 @@ def main():
             if row:
                 kept.append(row)
         germany = sum(1 for j in jobs or [] if GERMANY_RE.search(j["location"]))
+        if info["status"] == "ok" and jobs and not germany and info["ats"] not in FIXED:
+            info["status"] = "ok, but no jobs in Germany (check it is the right company)"
         health.append((name, city_of[name], info["status"], info["ats"], info["slug"],
                        len(jobs or []), germany, len(kept)))
         results.extend(kept)
 
-    have = {(r["company"].lower(), r["title"].lower()) for r in results}
+    def key(company, title):
+        c = re.sub(r"\b(gmbh|ag|se|inc|ltd|kg|co|germany|deutschland|group)\b|\.ai\b|[^a-z0-9]", "", company.lower())
+        return c, re.sub(r"[^a-z0-9]", "", title.lower())
+    have = {key(r["company"], r["title"]) for r in results}
     board_notes = []
     for board, reader in BOARDS.items():
         try:
@@ -666,9 +680,9 @@ def main():
         added = 0
         for company, j in pairs:
             row = assess(j, company, "")
-            if not row or (company.lower(), row["title"].lower()) in have:
+            if not row or key(company, row["title"]) in have:
                 continue
-            have.add((company.lower(), row["title"].lower()))
+            have.add(key(company, row["title"]))
             row["source"] = board
             if not j["desc"]:
                 row["flags"].append("ad text not read, check language")
@@ -679,7 +693,19 @@ def main():
     if not any(h[2].startswith("ok") for h in health):
         print("No company job list could be read at all (network problem?). Nothing saved.")
         return 1
+    handled = []
+    try:
+        with open(os.path.join(ROOT, "exclude.csv"), encoding="utf-8") as f:
+            handled = [{k: (v or "").strip().lower() for k, v in x.items()} for x in csv.DictReader(f)]
+    except FileNotFoundError:
+        pass
     for r in results:
+        ck = re.sub(r"[^a-z0-9]", "", r["company"].lower())
+        for h in handled:
+            if re.sub(r"[^a-z0-9]", "", h["company"]) in ck and h["title_contains"] in r["title"].lower():
+                r["handled"] = h["reason"]
+                r["flags"].append(h["reason"])
+                break
         r["first_seen"] = seen.setdefault(r["url"], today)
         r["new_today"] = r["first_seen"] == today
     results.sort(key=lambda r: (-r["score"], r["company"], r["title"]))
