@@ -376,6 +376,7 @@
  },
  "Choco": {
   "ats": "ashby",
+  "failing_since": "2026-12-06",
   "slug": "choco"
  },
  "Chrono24": {
