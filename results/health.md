@@ -1,114 +1,113 @@
-# Which company job lists could be read, 2026-12-16
+# Which company job lists could be read, 2026-12-17
 
-248 of 577 readable.
+247 of 577 readable.
 
 | Company | City | Status | Career page | Jobs | In Germany | Matching |
 |---|---|---|---|---|---|---|
-| 1KOMMA5 | Hamburg | ok | https://1komma5grad.jobs.personio.de | 345 | 251 | 0 |
+| 1KOMMA5 | Hamburg | ok | https://1komma5grad.jobs.personio.de | 337 | 244 | 0 |
 | 360T | Frankfurt | ok | https://360t.jobs.personio.de | 16 | 13 | 1 |
 | Ada Health | Berlin | ok, but no jobs in Germany (check it is the right company) | https://ada.jobs.personio.de | 1 | 0 | 0 |
 | adesso | Dortmund | ok, but no jobs in Germany (check it is the right company) | https://adesso.recruitee.com | 18 | 0 | 0 |
-| adjoe | Hamburg | ok | https://jobs.ashbyhq.com/adjoe | 43 | 25 | 0 |
-| Adjust | Berlin | ok, but no jobs in Germany (check it is the right company) | https://adjust.recruitee.com | 33 | 0 | 0 |
-| Adyen | Berlin | ok | https://job-boards.greenhouse.io/adyen | 230 | 7 | 0 |
+| adjoe | Hamburg | ok | https://jobs.ashbyhq.com/adjoe | 42 | 24 | 0 |
+| Adjust | Berlin | ok, but no jobs in Germany (check it is the right company) | https://adjust.recruitee.com | 34 | 0 | 0 |
+| Adyen | Berlin | ok | https://job-boards.greenhouse.io/adyen | 228 | 7 | 0 |
 | Agicap | Berlin | ok | https://jobs.lever.co/agicap | 23 | 10 | 0 |
 | AIDA Cruises | Rostock | ok, but no jobs in Germany (check it is the right company) | https://jobs.ashbyhq.com/aida | 3 | 0 | 0 |
 | Aignostics | Berlin | ok | https://aignostics.jobs.personio.de | 0 | 0 | 0 |
 | Air Up | Munich | ok | https://job-boards.greenhouse.io/airup | 1 | 1 | 0 |
 | Alasco | Munich | ok, but no jobs in Germany (check it is the right company) | https://jobs.lever.co/alasco | 1 | 0 | 0 |
-| Aleph Alpha | Heidelberg | ok | https://jobs.ashbyhq.com/alephalpha | 6 | 6 | 2 |
-| Almedia | Berlin | ok | https://jobs.ashbyhq.com/almedia | 36 | 22 | 3 |
+| Aleph Alpha | Heidelberg | ok | https://jobs.ashbyhq.com/alephalpha | 7 | 7 | 3 |
+| Almedia | Berlin | ok | https://jobs.ashbyhq.com/almedia | 35 | 21 | 2 |
 | Amazon Germany | Berlin | ok, but no jobs in Germany (check it is the right company) | https://amazon.jobs.personio.de | 3 | 0 | 0 |
 | Ankorstore | Berlin | ok, but no jobs in Germany (check it is the right company) | https://jobs.ashbyhq.com/ankorstore | 1 | 0 | 0 |
-| Appinio | Hamburg | ok | https://job-boards.greenhouse.io/appinio | 6 | 2 | 0 |
+| Appinio | Hamburg | ok | https://job-boards.greenhouse.io/appinio | 8 | 3 | 0 |
 | appliedAI Initiative | Munich | ok | https://appliedai.jobs.personio.de | 6 | 6 | 1 |
 | Arago | Frankfurt | ok, but no jobs in Germany (check it is the right company) | https://jobs.ashbyhq.com/arago | 16 | 0 | 0 |
-| Artefact Germany | Frankfurt | ok | https://job-boards.greenhouse.io/artefact | 81 | 6 | 5 |
-| AUTO1 Group | Berlin | ok | https://job-boards.greenhouse.io/auto1group | 502 | 231 | 0 |
+| Artefact Germany | Frankfurt | ok | https://job-boards.greenhouse.io/artefact | 84 | 10 | 6 |
+| AUTO1 Group | Berlin | ok | https://job-boards.greenhouse.io/auto1group | 495 | 230 | 0 |
 | Avi Medical | Munich | ok | https://job-boards.greenhouse.io/avimedical | 41 | 39 | 0 |
 | Babbel | Berlin | ok | https://jobs.ashbyhq.com/babbel | 8 | 6 | 0 |
 | Banxware | Berlin | ok | https://banxware.jobs.personio.de | 3 | 3 | 0 |
 | Bigpoint | Hamburg | ok | https://bigpoint.jobs.personio.de | 1 | 1 | 0 |
 | Billie | Berlin | ok | https://jobs.ashbyhq.com/billie | 1 | 1 | 0 |
-| Black Forest Labs | Freiburg | ok | https://jobs.ashbyhq.com/black-forest-labs | 15 | 12 | 1 |
+| Black Forest Labs | Freiburg | ok | https://jobs.ashbyhq.com/black-forest-labs | 14 | 12 | 1 |
 | Blacklane | Berlin | ok | https://job-boards.greenhouse.io/blacklane | 6 | 4 | 0 |
 | Blickfeld | Munich | ok | https://blickfeld.jobs.personio.de | 5 | 5 | 0 |
 | Blinkist | Berlin | ok | https://apply.workable.com/blinkist | 0 | 0 | 0 |
 | Bolt | Berlin | ok | https://jobs.ashbyhq.com/bolt | 0 | 0 | 0 |
-| Bosch | Stuttgart | ok | https://jobs.smartrecruiters.com/BoschGroup | 100 | 100 | 0 |
-| Brainlab | Munich | ok | https://jobs.smartrecruiters.com/brainlab | 31 | 31 | 0 |
-| Bunch | Berlin | ok | https://jobs.ashbyhq.com/bunch | 26 | 16 | 0 |
+| Bosch | Stuttgart | ok | https://jobs.smartrecruiters.com/BoschGroup | 100 | 100 | 2 |
+| Brainlab | Munich | ok | https://jobs.smartrecruiters.com/brainlab | 32 | 32 | 0 |
+| Bunch | Berlin | ok | https://jobs.ashbyhq.com/bunch | 27 | 16 | 0 |
 | Buynomics | Cologne | ok | https://job-boards.greenhouse.io/buynomics | 20 | 3 | 0 |
 | Cambrium | Berlin | ok | https://cambrium.jobs.personio.de | 0 | 0 | 0 |
-| Camunda | Berlin | ok | https://jobs.ashbyhq.com/camunda | 54 | 3 | 0 |
-| Capco | Frankfurt | ok | https://job-boards.greenhouse.io/capco | 687 | 58 | 11 |
+| Camunda | Berlin | ok | https://jobs.ashbyhq.com/camunda | 53 | 3 | 0 |
+| Capco | Frankfurt | ok | https://job-boards.greenhouse.io/capco | 663 | 41 | 5 |
 | Carbonfuture | Freiburg | ok | https://carbonfuture.recruitee.com | 0 | 0 | 0 |
 | CarOnSale | Berlin | ok | https://job-boards.greenhouse.io/caronsale | 87 | 75 | 0 |
-| Celonis | Munich | ok | https://job-boards.greenhouse.io/celonis | 247 | 59 | 5 |
+| Celonis | Munich | ok | https://job-boards.greenhouse.io/celonis | 248 | 59 | 5 |
 | Celus | Munich | ok | https://celus.jobs.personio.de | 0 | 0 | 0 |
 | Centogene | Rostock | ok, but no jobs in Germany (check it is the right company) | https://centogene.jobs.personio.de | 3 | 0 | 0 |
 | Choco | Berlin | ok | https://apply.workable.com/choco | 0 | 0 | 0 |
 | Chrono24 | Karlsruhe | ok | https://chrono24.jobs.personio.de | 19 | 10 | 0 |
 | Circula | Berlin | ok | https://circula.jobs.personio.de | 0 | 0 | 0 |
 | Clark | Frankfurt | ok, but no jobs in Germany (check it is the right company) | https://jobs.ashbyhq.com/clark | 10 | 0 | 0 |
-| Cloudflare | Munich | ok, but no jobs in Germany (check it is the right company) | https://job-boards.greenhouse.io/cloudflare | 554 | 0 | 0 |
+| Cloudflare | Munich | ok, but no jobs in Germany (check it is the right company) | https://job-boards.greenhouse.io/cloudflare | 557 | 0 | 0 |
 | codecentric | Solingen | ok | https://codecentric.jobs.personio.de | 15 | 15 | 4 |
 | collectAI | Hamburg | ok | https://collectai.jobs.personio.de | 1 | 1 | 0 |
 | Cologne Intelligence | Cologne | ok | https://cologneintelligence.recruitee.com | 0 | 0 | 0 |
-| commercetools | Munich | ok | https://job-boards.greenhouse.io/commercetools | 17 | 5 | 0 |
+| commercetools | Munich | ok | https://job-boards.greenhouse.io/commercetools | 15 | 3 | 0 |
 | Confluent | Berlin | ok | https://jobs.ashbyhq.com/confluent | 0 | 0 | 0 |
-| Contentful | Berlin | ok | https://job-boards.greenhouse.io/contentful | 47 | 3 | 0 |
+| Contentful | Berlin | ok | https://job-boards.greenhouse.io/contentful | 46 | 3 | 0 |
 | Continental | Hannover | ok | https://jobs.smartrecruiters.com/continental | 100 | 100 | 2 |
 | Crytek | Frankfurt | ok | https://jobs.lever.co/crytek | 7 | 6 | 0 |
-| Databricks | Berlin | ok | https://job-boards.greenhouse.io/databricks | 784 | 35 | 1 |
-| Dataiku | Munich | ok, but no jobs in Germany (check it is the right company) | https://job-boards.greenhouse.io/dataiku | 33 | 0 | 0 |
+| Databricks | Berlin | ok | https://job-boards.greenhouse.io/databricks | 777 | 34 | 1 |
+| Dataiku | Munich | ok, but no jobs in Germany (check it is the right company) | https://job-boards.greenhouse.io/dataiku | 34 | 0 | 0 |
 | Deck13 | Frankfurt | ok, but no jobs in Germany (check it is the right company) | https://deck13.jobs.personio.de | 2 | 0 | 0 |
 | DeepL | Cologne | ok | https://jobs.ashbyhq.com/deepl | 6 | 2 | 0 |
 | deepset | Berlin | ok | https://apply.workable.com/deepset | 0 | 0 | 0 |
-| Delivery Hero | Berlin | ok | https://jobs.smartrecruiters.com/DeliveryHero | 24 | 24 | 2 |
+| Delivery Hero | Berlin | ok | https://jobs.smartrecruiters.com/DeliveryHero | 22 | 22 | 1 |
 | dida | Berlin | ok | https://dida.jobs.personio.de | 9 | 9 | 4 |
-| Doctolib | Berlin | ok | https://jobs.ashbyhq.com/doctolib | 122 | 61 | 0 |
+| Doctolib | Berlin | ok | https://jobs.ashbyhq.com/doctolib | 119 | 59 | 0 |
 | Doctorly | Berlin | ok, but no jobs in Germany (check it is the right company) | https://doctorly.jobs.personio.de | 2 | 0 | 0 |
 | Dropbox Germany | Hamburg | ok, but no jobs in Germany (check it is the right company) | https://job-boards.greenhouse.io/dropbox | 81 | 0 | 0 |
 | E.ON Digital Technology | Essen | ok, but no jobs in Germany (check it is the right company) | https://jobs.ashbyhq.com/eon | 8 | 0 | 0 |
 | ecoworks | Berlin | ok | https://job-boards.greenhouse.io/ecoworks | 2 | 2 | 0 |
-| EGYM | Munich | ok | https://jobs.ashbyhq.com/egym | 34 | 28 | 0 |
+| EGYM | Munich | ok | https://jobs.ashbyhq.com/egym | 36 | 29 | 0 |
 | Ekimetrics | Berlin | ok, but no jobs in Germany (check it is the right company) | https://jobs.lever.co/ekimetrics | 30 | 0 | 0 |
 | ELEMENT Insurance | Berlin | ok | https://apply.workable.com/element | 0 | 0 | 0 |
-| ElevenLabs | Remote Germany | ok | https://jobs.ashbyhq.com/elevenlabs | 92 | 9 | 2 |
-| EMBL | Heidelberg | ok | https://embl.wd103.myworkdayjobs.com/EMBL | 22 | 14 | 2 |
+| ElevenLabs | Remote Germany | ok | https://jobs.ashbyhq.com/elevenlabs | 90 | 7 | 1 |
 | Enpal | Berlin | ok | https://jobs.ashbyhq.com/enpal | 188 | 149 | 6 |
-| Epic Games | Berlin | ok, but no jobs in Germany (check it is the right company) | https://job-boards.greenhouse.io/epicgames | 105 | 0 | 0 |
+| Epic Games | Berlin | ok, but no jobs in Germany (check it is the right company) | https://job-boards.greenhouse.io/epicgames | 103 | 0 | 0 |
 | ESO | Garching | ok, but no jobs in Germany (check it is the right company) | https://job-boards.greenhouse.io/eso | 11 | 0 | 0 |
-| Everdrop | Munich | ok | https://everdrop.recruitee.com | 9 | 9 | 0 |
+| Everdrop | Munich | ok | https://everdrop.recruitee.com | 8 | 8 | 0 |
 | Everphone | Berlin | ok | https://everphone.jobs.personio.de | 9 | 9 | 1 |
 | Fernride | Munich | ok | https://job-boards.greenhouse.io/fernride | 0 | 0 | 0 |
-| FINN | Munich | ok | https://jobs.lever.co/finn | 33 | 30 | 0 |
+| FINN | Munich | ok | https://jobs.lever.co/finn | 34 | 31 | 1 |
 | Finoa | Berlin | ok | https://finoa.jobs.personio.de | 0 | 0 | 0 |
 | flaconi | Berlin | ok | https://job-boards.greenhouse.io/flaconi | 13 | 13 | 0 |
 | Flink | Berlin | ok, but no jobs in Germany (check it is the right company) | https://jobs.ashbyhq.com/flink | 13 | 0 | 0 |
 | Flip | Stuttgart | ok, but no jobs in Germany (check it is the right company) | https://job-boards.greenhouse.io/flip | 14 | 0 | 0 |
-| Flix | Munich | ok | https://job-boards.greenhouse.io/flix | 180 | 61 | 1 |
+| Flix | Munich | ok | https://job-boards.greenhouse.io/flix | 171 | 59 | 1 |
 | Formo | Berlin | ok | https://formo.recruitee.com | 0 | 0 | 0 |
-| Forto | Berlin | ok | https://jobs.ashbyhq.com/forto | 12 | 9 | 0 |
+| Forto | Berlin | ok | https://jobs.ashbyhq.com/forto | 5 | 3 | 0 |
 | FREE NOW | Hamburg | ok | https://job-boards.greenhouse.io/freenow | 18 | 5 | 0 |
 | Freeletics | Munich | ok | https://freeletics.jobs.personio.de | 0 | 0 | 0 |
 | Gemma Analytics | Berlin | ok | https://gemma.jobs.personio.de | 0 | 0 | 0 |
-| GetYourGuide | Berlin | ok | https://jobs.ashbyhq.com/getyourguide | 80 | 57 | 0 |
-| GoStudent Germany | Berlin | ok | https://job-boards.greenhouse.io/gostudent | 21 | 4 | 0 |
+| GetYourGuide | Berlin | ok | https://jobs.ashbyhq.com/getyourguide | 78 | 56 | 0 |
+| GoStudent Germany | Berlin | ok | https://job-boards.greenhouse.io/gostudent | 22 | 4 | 0 |
 | Grover | Berlin | ok | https://job-boards.greenhouse.io/grover | 5 | 5 | 0 |
 | Gruner + Jahr / RTL Data | Hamburg | ok, but no jobs in Germany (check it is the right company) | https://rtl.recruitee.com | 4 | 0 | 0 |
-| Haufe Group | Freiburg | ok | https://jobs.smartrecruiters.com/haufegroup | 29 | 29 | 1 |
+| Haufe Group | Freiburg | ok | https://jobs.smartrecruiters.com/haufegroup | 31 | 31 | 1 |
 | Hawk AI | Munich | ok | https://jobs.ashbyhq.com/hawk | 18 | 8 | 3 |
 | Heidelberg Engineering | Heidelberg | ok | https://heidelbergengineering.jobs.personio.de | 22 | 18 | 0 |
-| HelloFresh | Berlin | ok | https://job-boards.greenhouse.io/hellofresh | 347 | 78 | 0 |
-| Helsing | Munich | ok | https://job-boards.greenhouse.io/helsing | 159 | 114 | 5 |
+| HelloFresh | Berlin | ok | https://job-boards.greenhouse.io/hellofresh | 342 | 74 | 0 |
+| Helsing | Munich | ok | https://job-boards.greenhouse.io/helsing | 158 | 111 | 5 |
 | HeyJobs | Berlin | ok | https://jobs.ashbyhq.com/heyjobs | 0 | 0 | 0 |
 | Holidu | Munich | ok | https://jobs.ashbyhq.com/holidu | 32 | 10 | 0 |
 | home24 | Berlin | ok | https://jobs.smartrecruiters.com/home24 | 9 | 9 | 0 |
-| HRS Group | Cologne | ok | https://jobs.ashbyhq.com/hrs | 17 | 7 | 0 |
+| HRS Group | Cologne | ok | https://jobs.ashbyhq.com/hrs | 19 | 7 | 0 |
 | idealo | Berlin | ok | https://apply.workable.com/idealo | 0 | 0 | 0 |
-| IDnow | Munich | ok | https://job-boards.greenhouse.io/idnow | 7 | 4 | 0 |
+| IDnow | Munich | ok | https://job-boards.greenhouse.io/idnow | 8 | 5 | 0 |
 | InnoGames | Hamburg | ok | https://jobs.lever.co/innogames | 4 | 4 | 0 |
 | inovex | Karlsruhe | ok | https://inovex.recruitee.com | 19 | 19 | 3 |
 | Instaffo | Heidelberg | ok | https://instaffo.jobs.personio.de | 6 | 6 | 0 |
@@ -125,8 +124,8 @@
 | Kolibri Games | Berlin | ok | https://jobs.lever.co/kolibrigames | 4 | 4 | 0 |
 | Kontist | Berlin | ok | https://apply.workable.com/kontist | 0 | 0 | 0 |
 | KONUX | Munich | ok | https://job-boards.greenhouse.io/konux | 2 | 2 | 0 |
-| KoRo | Berlin | ok | https://jobs.ashbyhq.com/koro | 18 | 17 | 1 |
-| KWS | Einbeck | ok, but no jobs in Germany (check it is the right company) | https://kws.recruitee.com | 177 | 0 | 0 |
+| KoRo | Berlin | ok | https://jobs.ashbyhq.com/koro | 19 | 18 | 1 |
+| KWS | Einbeck | ok, but no jobs in Germany (check it is the right company) | https://kws.recruitee.com | 174 | 0 | 0 |
 | Langfuse | Berlin | ok | https://jobs.ashbyhq.com/langfuse | 0 | 0 | 0 |
 | limehome | Munich | ok | https://limehome.recruitee.com | 20 | 13 | 0 |
 | LIQID | Berlin | ok | https://liqid.jobs.personio.de | 0 | 0 | 0 |
@@ -139,57 +138,57 @@
 | Merantix Momentum | Berlin | ok | https://merantix.jobs.personio.de | 10 | 9 | 1 |
 | Meta Germany | Berlin | ok, but no jobs in Germany (check it is the right company) | https://meta.recruitee.com | 1 | 0 | 0 |
 | METRO.digital | Duesseldorf | ok | https://job-boards.greenhouse.io/metro | 0 | 0 | 0 |
-| Mollie Germany | Munich | ok | https://jobs.ashbyhq.com/mollie | 44 | 1 | 0 |
+| Mollie Germany | Munich | ok | https://jobs.ashbyhq.com/mollie | 42 | 1 | 0 |
 | Mondu | Berlin | ok | https://apply.workable.com/mondu | 0 | 0 | 0 |
-| MongoDB | Berlin | ok | https://job-boards.greenhouse.io/mongodb | 451 | 11 | 0 |
-| Moonfare | Berlin | ok | https://job-boards.greenhouse.io/moonfare | 12 | 6 | 0 |
+| MongoDB | Berlin | ok | https://job-boards.greenhouse.io/mongodb | 450 | 11 | 0 |
+| Moonfare | Berlin | ok | https://job-boards.greenhouse.io/moonfare | 11 | 6 | 0 |
 | Morpheus Space | Dresden | ok | https://morpheusspace.recruitee.com | 0 | 0 | 0 |
 | Moss | Berlin | ok | https://jobs.ashbyhq.com/moss | 30 | 22 | 1 |
-| N26 | Berlin | ok | https://job-boards.greenhouse.io/n26 | 26 | 17 | 0 |
-| n8n | Berlin | ok | https://jobs.ashbyhq.com/n8n | 78 | 43 | 1 |
-| NavVis | Munich | ok | https://job-boards.greenhouse.io/navvis | 30 | 23 | 1 |
+| N26 | Berlin | ok | https://job-boards.greenhouse.io/n26 | 24 | 16 | 0 |
+| n8n | Berlin | ok | https://jobs.ashbyhq.com/n8n | 76 | 42 | 1 |
+| NavVis | Munich | ok | https://job-boards.greenhouse.io/navvis | 31 | 23 | 1 |
 | Netlight | Munich | ok | https://jobs.lever.co/netlight | 42 | 18 | 2 |
-| Nintendo of Europe | Frankfurt | ok, but no jobs in Germany (check it is the right company) | https://job-boards.greenhouse.io/nintendo | 56 | 0 | 0 |
-| Okta Germany | Munich | ok | https://job-boards.greenhouse.io/okta | 341 | 2 | 0 |
+| Nintendo of Europe | Frankfurt | ok, but no jobs in Germany (check it is the right company) | https://job-boards.greenhouse.io/nintendo | 57 | 0 | 0 |
+| Okta Germany | Munich | ok | https://job-boards.greenhouse.io/okta | 338 | 2 | 0 |
 | Oliver Wyman | Munich | ok, but no jobs in Germany (check it is the right company) | https://jobs.lever.co/oliverwyman | 2 | 0 | 0 |
 | Olympus Europa | Hamburg | ok, but no jobs in Germany (check it is the right company) | https://jobs.ashbyhq.com/olympus | 2 | 0 | 0 |
 | Omio | Berlin | ok | https://jobs.smartrecruiters.com/omio | 2 | 2 | 0 |
-| OpenAI Germany | Munich | ok | https://jobs.ashbyhq.com/openai | 902 | 17 | 3 |
+| OpenAI Germany | Munich | ok | https://jobs.ashbyhq.com/openai | 899 | 17 | 3 |
 | Orbem | Munich | ok | https://jobs.ashbyhq.com/orbem | 6 | 6 | 0 |
 | OroraTech | Munich | ok | https://ororatech.jobs.personio.de | 0 | 0 | 0 |
 | Ory | Munich | ok | https://ory.jobs.personio.de | 0 | 0 | 0 |
 | Ostrom | Berlin | ok | https://jobs.ashbyhq.com/ostrom | 3 | 3 | 1 |
 | ottonova | Munich | ok | https://ottonova.jobs.personio.de | 11 | 11 | 0 |
 | Outfittery | Berlin | ok | https://apply.workable.com/outfittery | 0 | 0 | 0 |
-| PAIR Finance | Berlin | ok | https://pair.jobs.personio.de | 16 | 12 | 1 |
-| Palantir | Munich | ok | https://jobs.lever.co/palantir | 311 | 1 | 3 |
-| Parloa | Berlin | ok | https://jobs.ashbyhq.com/parloa | 36 | 20 | 1 |
-| Peregrine Technologies | Berlin | ok, but no jobs in Germany (check it is the right company) | https://job-boards.greenhouse.io/peregrine | 27 | 0 | 0 |
-| Personio | Munich | ok | https://personio.jobs.personio.de | 64 | 51 | 0 |
+| PAIR Finance | Berlin | ok | https://pair.jobs.personio.de | 13 | 9 | 1 |
+| Palantir | Munich | ok | https://jobs.lever.co/palantir | 312 | 1 | 3 |
+| Parloa | Berlin | ok | https://jobs.ashbyhq.com/parloa | 34 | 18 | 1 |
+| Peregrine Technologies | Berlin | ok, but no jobs in Germany (check it is the right company) | https://job-boards.greenhouse.io/peregrine | 29 | 0 | 0 |
+| Personio | Munich | ok | https://personio.jobs.personio.de | 68 | 56 | 0 |
 | Pitch | Berlin | ok | https://apply.workable.com/pitch | 0 | 0 | 0 |
 | Planet A Foods | Munich | ok | https://planetafoods.jobs.personio.de | 6 | 5 | 0 |
-| Planet Labs Germany | Berlin | ok | https://job-boards.greenhouse.io/planetlabs | 119 | 20 | 0 |
-| Pleo | Berlin | ok | https://jobs.ashbyhq.com/pleo | 24 | 3 | 0 |
-| Pliant | Berlin | ok | https://jobs.ashbyhq.com/pliant | 30 | 15 | 0 |
+| Planet Labs Germany | Berlin | ok | https://job-boards.greenhouse.io/planetlabs | 120 | 20 | 0 |
+| Pleo | Berlin | ok | https://jobs.ashbyhq.com/pleo | 22 | 2 | 0 |
+| Pliant | Berlin | ok | https://jobs.ashbyhq.com/pliant | 29 | 15 | 0 |
 | ProGlove | Munich | ok | https://proglove.jobs.personio.de | 9 | 6 | 0 |
 | Proxima Fusion | Munich | ok | https://jobs.lever.co/proximafusion | 0 | 0 | 0 |
 | Qdrant | Berlin | ok | https://apply.workable.com/qdrant | 0 | 0 | 0 |
-| Qonto | Berlin | ok | https://jobs.ashbyhq.com/qonto | 60 | 11 | 0 |
-| Raisin | Berlin | ok | https://job-boards.greenhouse.io/raisin | 33 | 23 | 0 |
+| Qonto | Berlin | ok | https://jobs.ashbyhq.com/qonto | 59 | 11 | 0 |
+| Raisin | Berlin | ok | https://job-boards.greenhouse.io/raisin | 32 | 22 | 0 |
 | Rasa | Berlin | ok, but no jobs in Germany (check it is the right company) | https://jobs.ashbyhq.com/rasa | 2 | 0 | 0 |
 | Ratepay | Berlin | ok | https://ratepay.jobs.personio.de | 1 | 1 | 0 |
-| rebuy | Berlin | ok | https://rebuy.recruitee.com | 6 | 5 | 1 |
+| rebuy | Berlin | ok | https://rebuy.recruitee.com | 7 | 6 | 1 |
 | Remerge | Berlin | ok | https://apply.workable.com/remerge | 0 | 0 | 0 |
 | Reply Germany | Munich | ok, but no jobs in Germany (check it is the right company) | https://jobs.lever.co/reply | 39 | 0 | 0 |
 | ResearchGate | Berlin | ok | https://jobs.lever.co/researchgate | 1 | 1 | 0 |
-| Reverion | Munich | ok | https://reverion.jobs.personio.de | 29 | 10 | 0 |
+| Reverion | Munich | ok | https://reverion.jobs.personio.de | 30 | 11 | 0 |
 | Revolut Germany | Berlin | ok, but no jobs in Germany (check it is the right company) | https://revolut.jobs.personio.de | 3 | 0 | 0 |
 | Rewire | Heidelberg | ok | https://rewire.recruitee.com | 11 | 5 | 2 |
-| RobCo | Munich | ok | https://jobs.ashbyhq.com/robco | 29 | 22 | 1 |
+| RobCo | Munich | ok | https://jobs.ashbyhq.com/robco | 25 | 19 | 1 |
 | Rocket Factory Augsburg | Augsburg | ok | https://job-boards.greenhouse.io/rfa | 0 | 0 | 0 |
 | Roland Berger | Munich | ok | https://jobs.smartrecruiters.com/rolandberger | 61 | 61 | 2 |
 | SAS Institute Germany | Heidelberg | ok, but no jobs in Germany (check it is the right company) | https://job-boards.greenhouse.io/sas | 3 | 0 | 0 |
-| Scout24 | Berlin | ok | https://job-boards.greenhouse.io/Scout24 | 17 | 15 | 0 |
+| Scout24 | Berlin | ok | https://job-boards.greenhouse.io/Scout24 | 13 | 11 | 0 |
 | SellerX | Berlin | ok | https://jobs.ashbyhq.com/sellerx | 0 | 0 | 0 |
 | Sereact | Stuttgart | ok | https://jobs.ashbyhq.com/sereact | 47 | 36 | 0 |
 | Sharpist | Berlin | ok | https://sharpist.recruitee.com | 5 | 5 | 0 |
@@ -197,7 +196,7 @@
 | sipgate | Duesseldorf | ok | https://sipgate.jobs.personio.de | 4 | 4 | 0 |
 | Sixt Tech | Munich | ok | https://jobs.smartrecruiters.com/sixt | 100 | 100 | 2 |
 | SNOCKS | Mannheim | ok | https://snocks.jobs.personio.de | 8 | 7 | 0 |
-| Snowflake | Berlin | ok | https://jobs.ashbyhq.com/snowflake | 405 | 24 | 0 |
+| Snowflake | Berlin | ok | https://jobs.ashbyhq.com/snowflake | 406 | 24 | 0 |
 | Solaris | Berlin | ok | https://job-boards.greenhouse.io/solarisbank | 13 | 13 | 0 |
 | Spendesk | Berlin | ok | https://jobs.ashbyhq.com/spendesk | 0 | 0 | 0 |
 | Spreadshirt (Spread Group) | Leipzig | ok | https://spreadgroup.recruitee.com | 7 | 7 | 1 |
@@ -205,13 +204,13 @@
 | Staffbase | Chemnitz | ok | https://job-boards.greenhouse.io/staffbase | 27 | 13 | 0 |
 | Statista | Hamburg | ok | https://jobs.ashbyhq.com/statista | 10 | 6 | 1 |
 | statworx | Frankfurt | ok | https://statworx.jobs.personio.de | 24 | 24 | 9 |
-| Stripe | Berlin | ok | https://job-boards.greenhouse.io/stripe | 736 | 12 | 0 |
+| Stripe | Berlin | ok | https://job-boards.greenhouse.io/stripe | 737 | 12 | 0 |
 | StudySmarter (Vaia) | Munich | ok | https://studysmarter.jobs.personio.de | 3 | 3 | 0 |
-| SumUp | Berlin | ok | https://job-boards.greenhouse.io/sumup | 334 | 29 | 2 |
-| Synthesia | Munich | ok | https://jobs.ashbyhq.com/synthesia | 18 | 2 | 0 |
+| SumUp | Berlin | ok | https://job-boards.greenhouse.io/sumup | 325 | 25 | 1 |
+| Synthesia | Munich | ok | https://jobs.ashbyhq.com/synthesia | 16 | 2 | 0 |
 | Tacto | Munich | ok | https://jobs.ashbyhq.com/tacto | 30 | 28 | 1 |
 | tado | Munich | ok | https://tado.jobs.personio.de | 0 | 0 | 0 |
-| Taktile | Berlin | ok | https://jobs.ashbyhq.com/taktile | 45 | 19 | 1 |
+| Taktile | Berlin | ok | https://jobs.ashbyhq.com/taktile | 46 | 20 | 1 |
 | Tandem | Berlin | ok | https://tandem.jobs.personio.de | 2 | 1 | 0 |
 | Tanso | Munich | ok | https://tanso.jobs.personio.de | 5 | 5 | 1 |
 | Telli | Berlin | ok | https://jobs.ashbyhq.com/telli | 15 | 14 | 0 |
@@ -224,25 +223,25 @@
 | tozero | Munich | ok | https://tozero.jobs.personio.de | 2 | 1 | 0 |
 | Trade Republic | Berlin | ok | https://job-boards.greenhouse.io/traderepublicbank | 36 | 6 | 1 |
 | Trawa | Berlin | ok | https://jobs.ashbyhq.com/trawa | 1 | 1 | 0 |
-| trivago | Duesseldorf | ok | https://job-boards.greenhouse.io/trivago | 16 | 16 | 2 |
+| trivago | Duesseldorf | ok | https://job-boards.greenhouse.io/trivago | 17 | 17 | 2 |
 | TWAICE | Munich | ok | https://twaice.jobs.personio.de | 3 | 2 | 0 |
-| Twilio | Berlin | ok, but no jobs in Germany (check it is the right company) | https://job-boards.greenhouse.io/twilio | 102 | 0 | 0 |
+| Twilio | Berlin | ok, but no jobs in Germany (check it is the right company) | https://job-boards.greenhouse.io/twilio | 105 | 0 | 0 |
 | Ubilabs | Hamburg | ok | https://ubilabs.jobs.personio.de | 1 | 1 | 0 |
 | Ubisoft Germany | Berlin | ok | https://jobs.smartrecruiters.com/Ubisoft2 | 1 | 1 | 0 |
 | Unzer | Heidelberg | ok | https://jobs.lever.co/unzer | 10 | 6 | 1 |
-| Upvest | Berlin | ok | https://jobs.ashbyhq.com/upvest | 26 | 22 | 0 |
+| Upvest | Berlin | ok | https://jobs.ashbyhq.com/upvest | 23 | 20 | 0 |
 | Urlaubsguru | Holzwickede | ok, but no jobs in Germany (check it is the right company) | https://urlaubsguru.jobs.personio.de | 1 | 0 | 0 |
 | Userlane | Munich | ok | https://userlane.jobs.personio.de | 3 | 1 | 0 |
 | Vara | Berlin | ok | https://vara.jobs.personio.de | 0 | 0 | 0 |
-| Vattenfall Germany | Berlin | ok | https://jobs.smartrecruiters.com/vattenfall | 67 | 67 | 2 |
-| Vay | Berlin | ok, but no jobs in Germany (check it is the right company) | https://job-boards.greenhouse.io/vay | 17 | 0 | 0 |
+| Vattenfall Germany | Berlin | ok | https://jobs.smartrecruiters.com/vattenfall | 69 | 69 | 2 |
+| Vay | Berlin | ok, but no jobs in Germany (check it is the right company) | https://job-boards.greenhouse.io/vay | 18 | 0 | 0 |
 | Vector Informatik | Stuttgart | ok, but no jobs in Germany (check it is the right company) | https://jobs.ashbyhq.com/vector | 2 | 0 | 0 |
 | Verivox | Heidelberg | ok | https://verivox.jobs.personio.de | 7 | 7 | 0 |
 | Vivid Money | Berlin | ok | https://vivid.jobs.personio.de | 17 | 3 | 0 |
 | Wandelbots | Dresden | ok | https://wandelbots.jobs.personio.de | 8 | 7 | 0 |
-| Westwing | Munich | ok | https://westwing.jobs.personio.de | 53 | 49 | 1 |
-| Wingcopter | Darmstadt | ok, but no jobs in Germany (check it is the right company) | https://wingcopter.jobs.personio.de | 9 | 0 | 0 |
-| Wolt | Berlin | ok | https://job-boards.greenhouse.io/wolt | 201 | 30 | 0 |
+| Westwing | Munich | ok | https://westwing.jobs.personio.de | 55 | 50 | 1 |
+| Wingcopter | Darmstadt | ok, but no jobs in Germany (check it is the right company) | https://wingcopter.jobs.personio.de | 12 | 0 | 0 |
+| Wolt | Berlin | ok | https://job-boards.greenhouse.io/wolt | 203 | 29 | 0 |
 | Wooga | Berlin | ok | https://job-boards.greenhouse.io/wooga | 3 | 3 | 1 |
 | Wunder Mobility | Hamburg | ok | https://jobs.smartrecruiters.com/wundermobility | 2 | 2 | 0 |
 | Wunderflats | Berlin | ok | https://job-boards.greenhouse.io/wunderflats | 0 | 0 | 0 |
@@ -250,8 +249,8 @@
 | YAGER | Berlin | ok | https://yager.jobs.personio.de | 0 | 0 | 0 |
 | Zalando | Berlin | ok | https://jobs.zalando.com/en/jobs?search=data | 1 | 0 | 0 |
 | Zeiss Digital Innovation | Dresden | ok, but no jobs in Germany (check it is the right company) | https://jobs.lever.co/zeiss | 3 | 0 | 0 |
-| Zenjob | Berlin | ok | https://jobs.ashbyhq.com/zenjob | 7 | 7 | 0 |
-| Zeotap | Berlin | ok, but no jobs in Germany (check it is the right company) | https://zeotap.recruitee.com | 1 | 0 | 0 |
+| Zenjob | Berlin | ok | https://jobs.ashbyhq.com/zenjob | 6 | 6 | 0 |
+| Zeotap | Berlin | ok, but no jobs in Germany (check it is the right company) | https://zeotap.recruitee.com | 2 | 0 | 0 |
 | 1&1 / GMX | Karlsruhe | not found (cached) |  | 0 | 0 | 0 |
 | 50Hertz | Berlin | not found (cached) |  | 0 | 0 | 0 |
 | Aareon | Mainz | not found (cached) |  | 0 | 0 | 0 |
@@ -337,6 +336,7 @@
 | Ecosia | Berlin | not found (cached) |  | 0 | 0 | 0 |
 | Edgeless Systems | Bochum | not found (cached) |  | 0 | 0 | 0 |
 | Elinvar | Berlin | not found (cached) |  | 0 | 0 | 0 |
+| EMBL | Heidelberg | unreadable today | https://embl.wd103.myworkdayjobs.com/EMBL | 0 | 0 | 0 |
 | Emma Sleep | Frankfurt | not found (cached) |  | 0 | 0 | 0 |
 | Empolis | Kaiserslautern | not found (cached) |  | 0 | 0 | 0 |
 | Enapter | Berlin | not found (cached) |  | 0 | 0 | 0 |
