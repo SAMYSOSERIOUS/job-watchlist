@@ -1389,7 +1389,6 @@
  },
  "Morpheus Space": {
   "ats": "recruitee",
-  "failing_since": "2026-12-18",
   "slug": "morpheusspace"
  },
  "Moss": {
@@ -1737,7 +1736,6 @@
  },
  "Rewire": {
   "ats": "recruitee",
-  "failing_since": "2026-12-18",
   "slug": "rewire"
  },
  "Rhebo": {
