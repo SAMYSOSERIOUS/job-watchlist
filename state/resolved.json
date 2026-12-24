@@ -380,6 +380,7 @@
  },
  "Chrono24": {
   "ats": "personio",
+  "failing_since": "2026-12-24",
   "slug": "chrono24"
  },
  "Circula": {
