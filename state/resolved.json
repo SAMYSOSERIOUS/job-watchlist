@@ -380,7 +380,6 @@
  },
  "Chrono24": {
   "ats": "personio",
-  "failing_since": "2026-12-24",
   "slug": "chrono24"
  },
  "Circula": {
@@ -1732,8 +1731,7 @@
   "slug": "reverion"
  },
  "Revolut Germany": {
-  "ats": "personio",
-  "failing_since": "2026-12-22",
+  "ats": "workable",
   "slug": "revolut"
  },
  "Rewire": {
