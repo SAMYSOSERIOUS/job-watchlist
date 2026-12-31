@@ -1315,6 +1315,7 @@
  },
  "Masterplan": {
   "ats": "recruitee",
+  "failing_since": "2026-12-31",
   "slug": "masterplan"
  },
  "Materna": {
@@ -1343,6 +1344,7 @@
  },
  "Meta Germany": {
   "ats": "recruitee",
+  "failing_since": "2026-12-31",
   "slug": "meta"
  },
  "Microsoft Germany": {
@@ -2386,6 +2388,7 @@
  },
  "adesso": {
   "ats": "recruitee",
+  "failing_since": "2026-12-31",
   "slug": "adesso"
  },
  "adidas": {
