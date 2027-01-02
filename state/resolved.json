@@ -1733,7 +1733,6 @@
  },
  "Revolut Germany": {
   "ats": "workable",
-  "failing_since": "2027-01-01",
   "slug": "revolut"
  },
  "Rewire": {
